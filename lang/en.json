@@ -1,0 +1,373 @@
+{
+ "langName": "English",
+ "tagline": "Protect yourself from AI tricks",
+ "scoreTitle": "You are",
+ "scoreSuffix": "KImmune",
+ "scoreNone": "Take the check and find out how KImmune you are.",
+ "scoreWeak": "A few habits make you vulnerable. The chapters show you what to change.",
+ "scoreGood": "Strong! Still check the chapters – AI tricks keep changing.",
+ "startCheck": "2-minute check",
+ "redoCheck": "Redo the check",
+ "chapters": "Chapters",
+ "statusNew": "New",
+ "statusDone": "Done",
+ "back": "Back",
+ "next": "Next",
+ "finish": "Done",
+ "danger": "The risk",
+ "howReal": "How real is this today?",
+ "real1": "Shown in the lab · rare in daily life",
+ "real2": "Shown in studies · isolated real cases",
+ "real3": "Already happening · many cases",
+ "fromToday": "From today",
+ "source": "Source",
+ "card": "Card",
+ "yes": "Yes",
+ "no": "No",
+ "question": "Question",
+ "share": "Share",
+ "shareTitle": "Did you know?",
+ "shareFact": "A few seconds of your voice are enough to clone it with AI.",
+ "shareText": "I'm {score}% KImmune. And you? Take the check:",
+ "shareTextNoScore": "Do you know what AI can already do? Take the check:",
+ "shareButton": "Share with family",
+ "copied": "Link copied",
+ "codeTitle": "Family code word",
+ "codeText": "Agree on a word only your family knows. If someone calls in distress asking for money, ask for the word. If they don't know it: hang up and call back yourself.",
+ "codeIdea": "Code word idea",
+ "codeNew": "New suggestion",
+ "codeNote": "Not saved anywhere. Tell your family in person – never by chat.",
+ "codeWords": [
+  "Lighthouse",
+  "Rainboots",
+  "Pancake",
+  "Skyscraper",
+  "Moonrocket",
+  "Pumpkinsoup",
+  "Seahorse",
+  "Bicyclebell",
+  "Butterfly",
+  "Hedgehog"
+ ],
+ "footer": "Free · no account · no data leaves your phone",
+ "language": "Language",
+ "quiz": [
+  {
+   "q": "Do you type your PIN at ATMs or checkouts without covering it?",
+   "bad": "yes",
+   "ch": "typing"
+  },
+  {
+   "q": "Is your voicemail greeting recorded in your own voice?",
+   "bad": "yes",
+   "ch": "voice"
+  },
+  {
+   "q": "Are there public videos or voice messages of you online?",
+   "bad": "yes",
+   "ch": "voice"
+  },
+  {
+   "q": "Does your family have a code word for emergencies?",
+   "bad": "no",
+   "ch": "family"
+  },
+  {
+   "q": "Would you send money right away if your child called you crying?",
+   "bad": "yes",
+   "ch": "family"
+  },
+  {
+   "q": "Do you post photos where your fingertips are sharp (e.g. peace sign)?",
+   "bad": "yes",
+   "ch": "photos"
+  },
+  {
+   "q": "Do you sign store signature pads without reading the text first?",
+   "bad": "yes",
+   "ch": "signature"
+  },
+  {
+   "q": "Do you type passwords while your mic is on in a video call?",
+   "bad": "yes",
+   "ch": "typing"
+  }
+ ],
+ "chapterList": [
+  {
+   "id": "typing",
+   "name": "PIN & keyboard",
+   "cards": [
+    {
+     "t": "Covering your PIN",
+     "danger": "Researchers trained an AI on videos of covered PIN entries. It guessed 41% of 4-digit PINs within three tries – just from hand movements.",
+     "real": 2,
+     "todo": [
+      "Cover the whole keypad, not just your fingers",
+      "Pay contactless where possible",
+      "Look out for odd add-ons on ATMs"
+     ],
+     "src": {
+      "name": "University of Padua, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "Heat gives you away",
+     "danger": "Typing leaves heat on the keys. A University of Glasgow AI read 86% of passwords from thermal images taken within 20 seconds.",
+     "real": 1,
+     "todo": [
+      "Use long passwords, not short ones",
+      "Use fingerprint or face unlock instead of a code",
+      "Rest your palm on the keypad after typing"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "The mic is listening",
+     "danger": "UK researchers taught an AI to recognise keys by sound: 95% accuracy from a nearby phone, 93% over a Zoom call.",
+     "real": 1,
+     "todo": [
+      "Mute your mic in calls while typing passwords",
+      "Use a password manager so you rarely type",
+      "Turn on two-factor login"
+     ],
+     "src": {
+      "name": "Durham, Surrey & Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Erika is at the ATM. She holds her left hand over her right while typing her PIN.",
+    "q": "Is her PIN safe now?",
+    "opts": [
+     {
+      "a": "Yes, her hand hides everything",
+      "ok": false,
+      "fb": "Not quite. An AI can guess many PINs just from hand movements. Better: cover the whole keypad."
+     },
+     {
+      "a": "Not completely",
+      "ok": true,
+      "fb": "Right! Hand movements give a lot away. Cover the whole keypad or pay contactless."
+     }
+    ]
+   },
+   "task": "Check whether you can pay contactless at the checkout"
+  },
+  {
+   "id": "voice",
+   "name": "Your voice",
+   "cards": [
+    {
+     "t": "Three seconds is enough",
+     "danger": "McAfee researchers made an 85% voice match from just three seconds of audio. Free tools for this are online.",
+     "real": 3,
+     "todo": [
+      "Use a voicemail greeting without your voice",
+      "Think before posting voice videos publicly",
+      "Keep calls with strangers short"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "A familiar voice is no proof",
+     "danger": "German police report shock calls where an AI voice sounded like the victim's daughter and €45,000 was demanded.",
+     "real": 3,
+     "todo": [
+      "Hang up whenever money is demanded",
+      "Call back on the number you know",
+      "Ask for the code word (Family chapter)"
+     ],
+     "src": {
+      "name": "TECHBOOK / police, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "Klaus gets a call. He only says \"Hello, who's this?\". Silence, then the caller hangs up.",
+    "q": "Could this be risky?",
+    "opts": [
+     {
+      "a": "No, he barely said anything",
+      "ok": false,
+      "fb": "A few seconds of voice can be enough to copy it with AI. Say little to unknown callers."
+     },
+     {
+      "a": "Yes, a few seconds of voice can be enough",
+      "ok": true,
+      "fb": "Exactly! A few seconds can be enough for a voice copy. Keep calls with unknown numbers short."
+     }
+    ]
+   },
+   "task": "Switch your voicemail to a standard greeting without your voice"
+  },
+  {
+   "id": "family",
+   "name": "Family & code word",
+   "cards": [
+    {
+     "t": "Shock + money = scam",
+     "danger": "Scammers create panic: accident, arrest, bail. With AI, the call now sounds like a real relative.",
+     "real": 3,
+     "todo": [
+      "Emergency + money request = always hang up",
+      "Never hand money to a courier",
+      "Police never ask for money by phone"
+     ],
+     "src": {
+      "name": "Basel-Stadt cantonal police",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "The family code word",
+     "danger": "Police, consumer groups and the FBI recommend a secret code word. A cloned voice can do a lot – but it doesn't know your word.",
+     "real": 3,
+     "todo": [
+      "Pick a word together",
+      "Share it in person only, never in chat",
+      "Test each other now and then, playfully"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "The phone rings. \"Mum, I had an accident! I need 5,000 right now or I'll go to jail!\" It sounds exactly like her daughter.",
+    "q": "What do you do?",
+    "opts": [
+     {
+      "a": "Go to the bank and get the money",
+      "ok": false,
+      "fb": "That's exactly what scammers want. Emergency plus money request always means: hang up and call back yourself."
+     },
+     {
+      "a": "Hang up and call the daughter myself",
+      "ok": true,
+      "fb": "Perfect! Call the number you know. A code word makes it even faster."
+     }
+    ]
+   },
+   "task": "Agree on a code word with your family today"
+  },
+  {
+   "id": "photos",
+   "name": "Photos & fingers",
+   "cards": [
+    {
+     "t": "The peace sign",
+     "danger": "Japanese researchers recreated fingerprints from a photo taken three metres away – with sharp focus and strong light.",
+     "real": 1,
+     "todo": [
+      "Don't show fingertips head-on in photos",
+      "Don't post high-res hand photos publicly",
+      "Protect key accounts with a PIN as well"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "Lena posts a holiday photo, laughing and making a peace sign. The photo is razor sharp.",
+    "q": "Could someone misuse it?",
+    "opts": [
+     {
+      "a": "No, it's just a photo",
+      "ok": false,
+      "fb": "Researchers recreated fingerprints from photos like this. Rare, but possible."
+     },
+     {
+      "a": "Yes, maybe the fingerprints",
+      "ok": true,
+      "fb": "Right! Very sharp photos can reveal fingerprints. Rare, but easy to avoid."
+     }
+    ]
+   },
+   "task": "Look through your public photos: are fingertips clearly visible?"
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "cards": [
+    {
+     "t": "Signing on a pad",
+     "danger": "On a pad you see where you sign – not what. German consumer centres report contracts slipped in at the counter.",
+     "real": 3,
+     "todo": [
+      "Ask to see the full text first",
+      "Take a copy or ask for it by email",
+      "Never sign under time pressure"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg via utopia.de",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "Your signature online",
+     "danger": "Photos of signed documents can be copied digitally into other documents. That doesn't even need AI.",
+     "real": 2,
+     "todo": [
+      "Don't post photos of signed documents",
+      "Send scans only via secure channels",
+      "Check statements for unknown contracts"
+     ],
+     "src": {
+      "name": "fynk – signature forgery",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "At the phone shop, Peter is asked to sign a pad. The seller says: \"Just a confirmation, quickly here.\"",
+    "q": "What should Peter do?",
+    "opts": [
+     {
+      "a": "Sign, the seller knows best",
+      "ok": false,
+      "fb": "On a pad you can't see what you sign. That's how contracts sometimes get slipped in."
+     },
+     {
+      "a": "Ask to see the full text first",
+      "ok": true,
+      "fb": "Exactly! Ask to see everything or take a copy home. A trustworthy shop won't mind."
+     }
+    ]
+   },
+   "task": "Check your bank statement for contracts you don't recognise"
+  }
+ ],
+ "whatWouldYouDo": "What would you do?",
+ "doItNow": "Do it now",
+ "taskDone": "Done!",
+ "readAloud": "Read aloud",
+ "stop": "Stop",
+ "bigText": "Large text",
+ "shield": "Your shield",
+ "level": "Level",
+ "levelNames": [
+  "Newcomer",
+  "Aware",
+  "Alert",
+  "Protected",
+  "KImmune"
+ ],
+ "qrTitle": "Pass the app on",
+ "qrText": "Let the other person scan this code with their phone camera.",
+ "qrButton": "Show QR code",
+ "close": "Close",
+ "points": "points"
+}

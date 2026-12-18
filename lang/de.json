@@ -1,0 +1,373 @@
+{
+ "langName": "Deutsch",
+ "tagline": "Schütz dich vor KI-Tricks",
+ "scoreTitle": "Du bist zu",
+ "scoreSuffix": "KImmun",
+ "scoreNone": "Mach den Check und finde heraus, wie KImmun du bist.",
+ "scoreWeak": "Ein paar Gewohnheiten machen dich angreifbar. Die Kapitel zeigen dir, was du ändern kannst.",
+ "scoreGood": "Stark! Schau trotzdem in die Kapitel – KI-Tricks ändern sich ständig.",
+ "startCheck": "Check in 2 Minuten",
+ "redoCheck": "Check wiederholen",
+ "chapters": "Kapitel",
+ "statusNew": "Neu",
+ "statusDone": "Erledigt",
+ "back": "Zurück",
+ "next": "Weiter",
+ "finish": "Fertig",
+ "danger": "Die Gefahr",
+ "howReal": "Wie real ist das heute?",
+ "real1": "Im Labor gezeigt · im Alltag selten",
+ "real2": "In Studien gezeigt · Einzelfälle im Alltag",
+ "real3": "Passiert schon · viele Fälle",
+ "fromToday": "Ab heute",
+ "source": "Quelle",
+ "card": "Karte",
+ "yes": "Ja",
+ "no": "Nein",
+ "question": "Frage",
+ "share": "Teilen",
+ "shareTitle": "Wusstest du?",
+ "shareFact": "Ein paar Sekunden deiner Stimme reichen, um sie mit KI zu klonen.",
+ "shareText": "Ich bin zu {score} % KImmun. Und du? Mach den Check:",
+ "shareTextNoScore": "Wusstest du, was KI heute schon kann? Mach den Check:",
+ "shareButton": "In der Familie teilen",
+ "copied": "Link kopiert",
+ "codeTitle": "Familien-Codewort",
+ "codeText": "Legt gemeinsam ein Wort fest, das nur ihr kennt. Ruft jemand in Not an und will Geld, fragt nach dem Wort. Kennt er es nicht: auflegen und selbst zurückrufen.",
+ "codeIdea": "Idee für ein Codewort",
+ "codeNew": "Neuer Vorschlag",
+ "codeNote": "Wird nicht gespeichert. Sag es deiner Familie persönlich – nie per Chat.",
+ "codeWords": [
+  "Zitronenfalter",
+  "Leuchtturm",
+  "Gummistiefel",
+  "Pfannkuchen",
+  "Wolkenkratzer",
+  "Igelhaus",
+  "Mondrakete",
+  "Kürbissuppe",
+  "Seepferdchen",
+  "Fahrradklingel"
+ ],
+ "footer": "Kostenlos · ohne Konto · keine Daten verlassen dein Handy",
+ "language": "Sprache",
+ "quiz": [
+  {
+   "q": "Tippst du deine PIN am Automaten oder an der Kasse ohne Sichtschutz ein?",
+   "bad": "yes",
+   "ch": "typing"
+  },
+  {
+   "q": "Hast du eine Mailbox-Ansage mit deiner eigenen Stimme?",
+   "bad": "yes",
+   "ch": "voice"
+  },
+  {
+   "q": "Sind öffentliche Videos oder Sprachnachrichten mit deiner Stimme im Netz?",
+   "bad": "yes",
+   "ch": "voice"
+  },
+  {
+   "q": "Habt ihr in der Familie ein Codewort für Notfälle?",
+   "bad": "no",
+   "ch": "family"
+  },
+  {
+   "q": "Würdest du sofort Geld schicken, wenn dein Kind weinend anruft?",
+   "bad": "yes",
+   "ch": "family"
+  },
+  {
+   "q": "Postest du Fotos, auf denen deine Fingerspitzen scharf zu sehen sind (z. B. Peace-Zeichen)?",
+   "bad": "yes",
+   "ch": "photos"
+  },
+  {
+   "q": "Unterschreibst du auf dem Pad im Laden, ohne den Text vorher gelesen zu haben?",
+   "bad": "yes",
+   "ch": "signature"
+  },
+  {
+   "q": "Tippst du Passwörter, während in einem Videocall dein Mikro an ist?",
+   "bad": "yes",
+   "ch": "typing"
+  }
+ ],
+ "chapterList": [
+  {
+   "id": "typing",
+   "name": "PIN & Tastatur",
+   "cards": [
+    {
+     "t": "PIN eintippen mit Sichtschutz",
+     "danger": "Forscher haben eine KI mit Videos von verdeckten PIN-Eingaben trainiert. Sie erriet 41 % der vierstelligen PINs in drei Versuchen – allein aus den Bewegungen der Hand.",
+     "real": 2,
+     "todo": [
+      "Ganzes Tastenfeld abdecken, nicht nur die Finger",
+      "Wo möglich kontaktlos bezahlen",
+      "Auf auffällige Aufbauten am Automaten achten"
+     ],
+     "src": {
+      "name": "Universität Padua, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "Wärme verrät, was du getippt hast",
+     "danger": "Nach dem Tippen bleibt Wärme auf den Tasten. Eine KI der Uni Glasgow las daraus 86 % der Passwörter, wenn das Wärmebild innerhalb von 20 Sekunden gemacht wurde.",
+     "real": 1,
+     "todo": [
+      "Lange Passwörter statt kurzer nutzen",
+      "Fingerabdruck oder Gesichtserkennung statt Code",
+      "Nach dem Tippen kurz die Hand aufs Tastenfeld legen"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "Das Mikro hört mit",
+     "danger": "Britische Forscher brachten einer KI bei, Tasten am Klang zu erkennen: 95 % Treffer über ein Handy daneben, 93 % über einen Zoom-Call.",
+     "real": 1,
+     "todo": [
+      "Im Videocall Mikro stumm, wenn du Passwörter tippst",
+      "Passwort-Manager nutzen, dann tippst du kaum",
+      "Zwei-Faktor-Anmeldung einschalten"
+     ],
+     "src": {
+      "name": "Durham, Surrey & Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Erika hebt am Automaten Geld ab. Sie hält die linke Hand über die rechte, während sie die PIN tippt.",
+    "q": "Ist ihre PIN damit sicher?",
+    "opts": [
+     {
+      "a": "Ja, die Hand verdeckt alles",
+      "ok": false,
+      "fb": "Leider nicht ganz. Eine KI kann aus den Bewegungen der Hand viele PINs erraten. Besser: das ganze Tastenfeld abdecken."
+     },
+     {
+      "a": "Nicht ganz",
+      "ok": true,
+      "fb": "Richtig! Die Bewegung der Hand verrät viel. Am besten das ganze Tastenfeld abdecken oder kontaktlos zahlen."
+     }
+    ]
+   },
+   "task": "Prüfe, ob du an der Kasse kontaktlos zahlen kannst"
+  },
+  {
+   "id": "voice",
+   "name": "Deine Stimme",
+   "cards": [
+    {
+     "t": "Drei Sekunden reichen",
+     "danger": "Forscher von McAfee bekamen mit nur drei Sekunden Audio eine Stimmkopie mit 85 % Ähnlichkeit. Kostenlose Werkzeuge dafür gibt es im Netz.",
+     "real": 3,
+     "todo": [
+      "Mailbox-Ansage ohne eigene Stimme",
+      "Öffentliche Sprach-Videos bewusst posten",
+      "Fremden am Telefon nicht lange erzählen"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "Eine vertraute Stimme ist kein Beweis",
+     "danger": "Die Polizei berichtet von Schockanrufen, bei denen eine KI-Stimme wie die eigene Tochter klang und 45.000 € verlangt wurden.",
+     "real": 3,
+     "todo": [
+      "Bei Geldforderung immer auflegen",
+      "Selbst unter der bekannten Nummer zurückrufen",
+      "Codewort abfragen (Kapitel Familie)"
+     ],
+     "src": {
+      "name": "TECHBOOK / Polizei, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "Klaus bekommt einen Anruf. Er sagt nur „Hallo, wer ist da?“. Am anderen Ende ist es still, dann wird aufgelegt.",
+    "q": "Kann das gefährlich sein?",
+    "opts": [
+     {
+      "a": "Nein, er hat ja kaum etwas gesagt",
+      "ok": false,
+      "fb": "Wenige Sekunden Stimme können schon reichen, um sie mit KI nachzumachen. Bei unbekannten Anrufen lieber wenig sagen."
+     },
+     {
+      "a": "Ja, schon ein paar Sekunden Stimme reichen",
+      "ok": true,
+      "fb": "Genau! Wenige Sekunden reichen für eine Stimmkopie. Bei fremden Nummern lieber kurz halten."
+     }
+    ]
+   },
+   "task": "Ändere deine Mailbox-Ansage auf eine Standard-Ansage ohne deine Stimme"
+  },
+  {
+   "id": "family",
+   "name": "Familie & Codewort",
+   "cards": [
+    {
+     "t": "Schock + Geld = Betrug",
+     "danger": "Betrüger erzeugen Panik: Unfall, Festnahme, Kaution. Mit KI klingt der Anruf heute wie ein echter Angehöriger.",
+     "real": 3,
+     "todo": [
+      "Notfall + Geldforderung = immer auflegen",
+      "Niemals Geld an Abholer übergeben",
+      "Die Polizei verlangt am Telefon nie Geld"
+     ],
+     "src": {
+      "name": "Kantonspolizei Basel-Stadt",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "Das Familien-Codewort",
+     "danger": "Polizei, Verbraucherzentralen und das FBI empfehlen ein geheimes Codewort. Eine geklonte Stimme kann vieles – euer Wort kennt sie nicht.",
+     "real": 3,
+     "todo": [
+      "Gemeinsam ein Wort festlegen",
+      "Nur persönlich weitersagen, nie im Chat",
+      "Ab und zu spielerisch abfragen"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "Das Telefon klingelt. „Mama, ich hatte einen Unfall! Ich brauche sofort 5.000 Euro, sonst komme ich ins Gefängnis!“ Die Stimme klingt genau wie die Tochter.",
+    "q": "Was tust du?",
+    "opts": [
+     {
+      "a": "Sofort zur Bank und Geld holen",
+      "ok": false,
+      "fb": "Genau darauf setzen die Betrüger. Notfall plus Geldforderung heißt immer: auflegen und selbst zurückrufen."
+     },
+     {
+      "a": "Auflegen und die Tochter selbst anrufen",
+      "ok": true,
+      "fb": "Perfekt! Ruf unter der Nummer an, die du kennst. Mit einem Codewort geht es noch schneller."
+     }
+    ]
+   },
+   "task": "Vereinbare heute mit deiner Familie ein Codewort"
+  },
+  {
+   "id": "photos",
+   "name": "Fotos & Finger",
+   "cards": [
+    {
+     "t": "Das Peace-Zeichen",
+     "danger": "Japanische Forscher stellten Fingerabdrücke aus einem Foto wieder her, das aus drei Metern Entfernung aufgenommen wurde – bei guter Schärfe und viel Licht.",
+     "real": 1,
+     "todo": [
+      "Fingerspitzen auf Fotos nicht frontal zeigen",
+      "Hochaufgelöste Handfotos nicht öffentlich posten",
+      "Wichtige Konten zusätzlich mit PIN schützen"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "Lena postet ein Urlaubsfoto. Sie lacht in die Kamera und macht das Peace-Zeichen. Das Foto ist gestochen scharf.",
+    "q": "Kann man daraus etwas Gefährliches machen?",
+    "opts": [
+     {
+      "a": "Nein, das ist doch nur ein Foto",
+      "ok": false,
+      "fb": "Forscher konnten aus so einem scharfen Foto Fingerabdrücke nachbauen. Das ist selten, aber möglich."
+     },
+     {
+      "a": "Ja, vielleicht die Fingerabdrücke",
+      "ok": true,
+      "fb": "Richtig! Bei sehr scharfen Fotos lassen sich Fingerabdrücke nachbauen. Selten, aber einfach zu vermeiden."
+     }
+    ]
+   },
+   "task": "Schau deine öffentlichen Fotos durch: Sind Fingerspitzen scharf zu sehen?"
+  },
+  {
+   "id": "signature",
+   "name": "Unterschrift",
+   "cards": [
+    {
+     "t": "Unterschreiben auf dem Pad",
+     "danger": "Auf dem Pad siehst du, wo du unterschreibst – aber nicht, was. Verbraucherzentralen berichten von untergeschobenen Verträgen im Laden.",
+     "real": 3,
+     "todo": [
+      "Vorher den Text lesbar zeigen lassen",
+      "Eine Kopie mitnehmen oder per Mail verlangen",
+      "Nie unter Zeitdruck unterschreiben"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg via utopia.de",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "Unterschrift im Netz",
+     "danger": "Fotos von unterschriebenen Dokumenten lassen sich digital kopieren und in fremde Dokumente einsetzen. Dafür braucht es nicht mal KI.",
+     "real": 2,
+     "todo": [
+      "Keine Fotos unterschriebener Dokumente posten",
+      "Scans nur verschlüsselt verschicken",
+      "Kontoauszüge auf unbekannte Verträge prüfen"
+     ],
+     "src": {
+      "name": "fynk – Unterschriftsfälschung",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Im Handyladen soll Peter auf einem Pad unterschreiben. Der Verkäufer sagt: „Das ist nur die Bestätigung, schnell hier.“",
+    "q": "Was sollte Peter tun?",
+    "opts": [
+     {
+      "a": "Unterschreiben, der Verkäufer weiß es ja",
+      "ok": false,
+      "fb": "Auf dem Pad sieht man nicht, was man unterschreibt. So werden manchmal Verträge untergeschoben."
+     },
+     {
+      "a": "Erst den ganzen Text zeigen lassen",
+      "ok": true,
+      "fb": "Genau! Lass dir alles zeigen oder nimm eine Kopie mit nach Hause. Ein seriöser Laden hat damit kein Problem."
+     }
+    ]
+   },
+   "task": "Prüfe deinen Kontoauszug auf Verträge, die du nicht kennst"
+  }
+ ],
+ "whatWouldYouDo": "Was würdest du tun?",
+ "doItNow": "Mach's jetzt",
+ "taskDone": "Erledigt!",
+ "readAloud": "Vorlesen",
+ "stop": "Stopp",
+ "bigText": "Große Schrift",
+ "shield": "Dein Schutzschild",
+ "level": "Stufe",
+ "levelNames": [
+  "Neuling",
+  "Aufmerksam",
+  "Wachsam",
+  "Geschützt",
+  "KImmun"
+ ],
+ "qrTitle": "App weitergeben",
+ "qrText": "Lass die andere Person diesen Code mit der Handy-Kamera scannen.",
+ "qrButton": "QR-Code zeigen",
+ "close": "Schließen",
+ "points": "Punkte"
+}
