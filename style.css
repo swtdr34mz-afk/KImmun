@@ -38,3 +38,4 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 #qrCode{background:#fff;border-radius:12px;padding:12px;margin:16px 0}#qrCode img,#qrCode svg{width:100%;height:auto;display:block}
 dialog p{margin-bottom:16px}
 @media (prefers-reduced-motion:no-preference){.pop{animation:pop .25s ease-out}@keyframes pop{from{transform:scale(.97);opacity:.6}}}
+[dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}

@@ -2,7 +2,7 @@
 
 ## Stand (18.12.2026)
 - Web-App (PWA) gegen KI-Tricks, Zielgruppe Laien und ältere Menschen. Kein Build-Schritt, reines HTML/CSS/JS.
-- Sprachen: Deutsch + Englisch (`lang/de.json`, `lang/en.json`). Neue Sprache = JSON kopieren, übersetzen, in `LANGS` (app.js) und `FILES` (sw.js) eintragen.
+- 12 Sprachen: DE, EN, ES, FR, IT, PT, NL, PL, TR, UK, RU, AR (Arabisch von rechts nach links). Neue Sprache = JSON kopieren, übersetzen, in `LANGS` (app.js) und `FILES` (sw.js) eintragen, Cache-Version in sw.js hochzählen.
 - 5 Kapitel: PIN & Tastatur, Stimme, Familie & Codewort, Fotos & Finger, Unterschrift. Jede Karte hat Quelle + Realitäts-Stufe (1–3).
 - Lernsystem: 2-Minuten-Check (Score), pro Kapitel Alltagsgeschichte mit „Was würdest du tun?“, Info-Karten, „Mach's jetzt“-Aufgabe, Punkte + Schutzschild-Stufen, Vorlesen (Sprachausgabe des Handys), große Schrift, QR-Code zum Weitergeben, Teilen-Karte, Codewort-Vorschläge (nicht gespeichert).
 - Fortschritt nur in localStorage, keine Daten verlassen das Gerät.
@@ -10,7 +10,7 @@
 
 ## Offene Punkte
 - GitHub Pages einschalten (Settings → Pages → Branch `main`, Ordner `/`).
-- Weitere Sprachen: FR, ES, IT, TR, PL, UK, RU, AR (RTL beachten), PT, NL – Übersetzungen von Muttersprachlern prüfen lassen.
+- Übersetzungen (außer DE/EN) von Muttersprachlern prüfen lassen, z. B. per Discord-Aufruf.
 - Mehr Kapitel (z. B. Deepfake-Videos, gefälschte Promi-Werbung, Fake-Nachrichten von „Bank/Polizei“, Kinderfotos).
 - „Karte des Tages“ / sanfte Erinnerungen, Familien-Modus (Enkel richtet für Oma ein), Druck-Version als Flyer.
 - Name/Marke vor großem Start prüfen (erste Suche: keine gleichnamige App gefunden).

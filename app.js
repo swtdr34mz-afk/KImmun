@@ -1,6 +1,7 @@
 'use strict';
 // KImmun – Lern-App gegen KI-Tricks. Keine Daten verlassen das Gerät.
-const LANGS = { de: 'Deutsch', en: 'English' };
+const LANGS = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', pt: 'Português', nl: 'Nederlands', pl: 'Polski', tr: 'Türkçe', uk: 'Українська', ru: 'Русский', ar: 'العربية' };
+const RTL = ['ar'];
 const LEVELS = [0, 30, 80, 150, 220];
 const $ = (s) => document.querySelector(s);
 const app = $('#app');
@@ -27,6 +28,7 @@ async function setLang(l) {
   S.lang = l; save();
   T = await (await fetch('lang/' + l + '.json')).json();
   document.documentElement.lang = l;
+  document.documentElement.dir = RTL.includes(l) ? 'rtl' : 'ltr';
   render();
 }
 
@@ -40,7 +42,7 @@ function speak(text) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = S.lang === 'de' ? 'de-DE' : S.lang;
+  u.lang = S.lang;
   u.rate = 0.92;
   speechSynthesis.speak(u);
 }
@@ -114,7 +116,7 @@ function check() {
   <div class="bar"><i style="width:${(i / T.quiz.length) * 100}%"></i></div>
   <section class="card pop"><p class="big-q">${esc(q.q)}</p>${readBtn(q.q)}</section>
   <div class="row"><button class="btn primary" data-ans="yes">${T.yes}</button><button class="btn primary" data-ans="no">${T.no}</button></div>
-  <button class="btn ghost" data-act="home">← ${T.back}</button>`;
+  <button class="btn ghost" data-act="home"><span class="arr">←</span> ${T.back}</button>`;
 }
 
 function chapter() {
@@ -128,13 +130,13 @@ function chapter() {
     if (view.pick != null) {
       const o = st.opts[view.pick];
       fb = `<div class="fb ${o.ok ? 'ok' : 'bad'} pop">${esc(o.fb)}</div>${readBtn(o.fb)}
-      <button class="btn primary" data-step="1">${T.next} →</button>`;
+      <button class="btn primary" data-step="1">${T.next} <span class="arr">→</span></button>`;
     } else {
       fb = st.opts.map((o, k) => `<button class="btn" data-pick="${k}">${esc(o.a)}</button>`).join('');
     }
     return `${prog}<section class="card pop"><p class="label">${T.whatWouldYouDo}</p>
       <p class="big-q">${esc(st.text)}</p><p><b>${esc(st.q)}</b></p>${readBtn(st.text + ' ' + st.q)}</section>${fb}
-      <button class="btn ghost" data-act="home">← ${T.back}</button>`;
+      <button class="btn ghost" data-act="home"><span class="arr">←</span> ${T.back}</button>`;
   }
   if (s <= c.cards.length) {
     const k = c.cards[s - 1];
@@ -147,13 +149,13 @@ function chapter() {
       <div class="card accent"><p class="label">${T.fromToday}</p><ul class="todo">${k.todo.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>
       <p class="muted small">${T.source}: <a href="${esc(k.src.url)}" target="_blank" rel="noopener">${esc(k.src.name)}</a></p>
     </section>
-    <div class="row"><button class="btn" data-step="${s - 1}">← ${T.back}</button><button class="btn primary" data-step="${s + 1}">${T.next} →</button></div>`;
+    <div class="row"><button class="btn" data-step="${s - 1}"><span class="arr">←</span> ${T.back}</button><button class="btn primary" data-step="${s + 1}">${T.next} <span class="arr">→</span></button></div>`;
   }
   const done = !!S.tasks[c.id];
   return `${prog}<section class="card accent pop"><p class="label">💪 ${T.doItNow}</p>
     <p class="big-q">${esc(c.task)}</p>${readBtn(c.task)}
     <button class="btn primary" data-act="task" ${done ? 'disabled' : ''}>${done ? '✓ ' + T.taskDone : T.taskDone}</button></section>
-    <div class="row"><button class="btn" data-step="${s - 1}">← ${T.back}</button><button class="btn primary" data-act="finish">${T.finish}</button></div>`;
+    <div class="row"><button class="btn" data-step="${s - 1}"><span class="arr">←</span> ${T.back}</button><button class="btn primary" data-act="finish">${T.finish}</button></div>`;
 }
 
 function render() {

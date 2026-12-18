@@ -1,0 +1,89 @@
+{
+ "langName": "Español",
+ "tagline": "Protégete de los trucos de la IA",
+ "scoreTitle": "Eres",
+ "scoreSuffix": "KInmune",
+ "scoreNone": "Haz el test y descubre lo KInmune que eres.",
+ "scoreWeak": "Algunos hábitos te hacen vulnerable. Los capítulos te muestran qué cambiar.",
+ "scoreGood": "¡Muy bien! Aun así, mira los capítulos: los trucos de la IA cambian constantemente.",
+ "startCheck": "Test de 2 minutos",
+ "redoCheck": "Repetir el test",
+ "chapters": "Capítulos",
+ "statusNew": "Nuevo",
+ "statusDone": "Hecho",
+ "back": "Atrás",
+ "next": "Siguiente",
+ "finish": "Terminar",
+ "danger": "El riesgo",
+ "howReal": "¿Qué tan real es hoy?",
+ "real1": "Demostrado en laboratorio · raro en la vida diaria",
+ "real2": "Demostrado en estudios · casos aislados",
+ "real3": "Ya ocurre · muchos casos",
+ "fromToday": "Desde hoy",
+ "source": "Fuente",
+ "card": "Tarjeta",
+ "yes": "Sí",
+ "no": "No",
+ "question": "Pregunta",
+ "share": "Compartir",
+ "shareTitle": "¿Sabías que…?",
+ "shareFact": "Unos segundos de tu voz bastan para clonarla con IA.",
+ "shareText": "Soy {score} % KInmune. ¿Y tú? Haz el test:",
+ "shareTextNoScore": "¿Sabes lo que la IA ya puede hacer? Haz el test:",
+ "shareButton": "Compartir con la familia",
+ "copied": "Enlace copiado",
+ "codeTitle": "Palabra clave familiar",
+ "codeText": "Acordad una palabra que solo conozca vuestra familia. Si alguien llama angustiado pidiendo dinero, pregunta por la palabra. Si no la sabe: cuelga y llama tú.",
+ "codeIdea": "Idea de palabra clave",
+ "codeNew": "Otra sugerencia",
+ "codeNote": "No se guarda en ningún sitio. Díselo a tu familia en persona, nunca por chat.",
+ "codeWords": ["Faro", "Botas de lluvia", "Tortita", "Rascacielos", "Cohete lunar", "Sopa de calabaza", "Caballito de mar", "Timbre de bici", "Mariposa", "Erizo"],
+ "footer": "Gratis · sin cuenta · ningún dato sale de tu móvil",
+ "language": "Idioma",
+ "quiz": [
+  {"q": "¿Tecleas tu PIN en cajeros o cajas sin taparlo?", "bad": "yes", "ch": "typing"},
+  {"q": "¿Tu buzón de voz tiene un saludo con tu propia voz?", "bad": "yes", "ch": "voice"},
+  {"q": "¿Hay vídeos o mensajes de voz tuyos públicos en internet?", "bad": "yes", "ch": "voice"},
+  {"q": "¿Tenéis en la familia una palabra clave para emergencias?", "bad": "no", "ch": "family"},
+  {"q": "¿Enviarías dinero enseguida si tu hijo te llamara llorando?", "bad": "yes", "ch": "family"},
+  {"q": "¿Publicas fotos donde se ven nítidas las yemas de tus dedos (p. ej. signo de la paz)?", "bad": "yes", "ch": "photos"},
+  {"q": "¿Firmas en la pantalla de la tienda sin leer antes el texto?", "bad": "yes", "ch": "signature"},
+  {"q": "¿Tecleas contraseñas con el micrófono abierto en una videollamada?", "bad": "yes", "ch": "typing"}
+ ],
+ "chapterList": [
+  {"id": "typing", "name": "PIN y teclado", "cards": [
+   {"t": "Tapar el PIN", "danger": "Unos investigadores entrenaron una IA con vídeos de PIN tapados. Adivinó el 41 % de los PIN de 4 cifras en tres intentos, solo por los movimientos de la mano.", "real": 2, "todo": ["Tapa todo el teclado, no solo los dedos", "Paga sin contacto cuando puedas", "Fíjate en piezas raras en el cajero"], "src": {"name": "Universidad de Padua, 2021", "url": "https://www.unipd.it/node/83381"}},
+   {"t": "El calor te delata", "danger": "Al teclear queda calor en las teclas. Una IA de la Universidad de Glasgow leyó el 86 % de las contraseñas con imágenes térmicas tomadas en 20 segundos.", "real": 1, "todo": ["Usa contraseñas largas", "Usa huella o cara en lugar de un código", "Apoya la mano en el teclado después de teclear"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
+   {"t": "El micrófono escucha", "danger": "Investigadores británicos enseñaron a una IA a reconocer teclas por el sonido: 95 % de aciertos con un móvil al lado, 93 % por Zoom.", "real": 1, "todo": ["Silencia el micro en llamadas al teclear contraseñas", "Usa un gestor de contraseñas", "Activa la verificación en dos pasos"], "src": {"name": "Durham, Surrey y Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
+  ], "story": {"text": "Erika saca dinero en el cajero. Pone la mano izquierda sobre la derecha mientras teclea el PIN.", "q": "¿Está segura su PIN así?", "opts": [{"a": "Sí, la mano lo tapa todo", "ok": false, "fb": "No del todo. Una IA puede adivinar muchos PIN solo por los movimientos de la mano. Mejor: tapa todo el teclado."}, {"a": "No del todo", "ok": true, "fb": "¡Correcto! El movimiento de la mano revela mucho. Tapa todo el teclado o paga sin contacto."}]}, "task": "Comprueba si puedes pagar sin contacto en la caja"},
+  {"id": "voice", "name": "Tu voz", "cards": [
+   {"t": "Tres segundos bastan", "danger": "Investigadores de McAfee lograron una copia de voz con un 85 % de parecido con solo tres segundos de audio. Hay herramientas gratuitas en internet.", "real": 3, "todo": ["Usa un saludo de buzón sin tu voz", "Piensa antes de publicar vídeos con tu voz", "Habla poco con desconocidos al teléfono"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
+   {"t": "Una voz conocida no es prueba", "danger": "La policía alemana informa de llamadas en las que una voz de IA sonaba como la hija de la víctima y se pedían 45.000 €.", "real": 3, "todo": ["Cuelga siempre que te pidan dinero", "Llama tú al número que conoces", "Pregunta la palabra clave (capítulo Familia)"], "src": {"name": "TECHBOOK / policía, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
+  ], "story": {"text": "Klaus recibe una llamada. Solo dice «¿Hola, quién es?». Silencio, y cuelgan.", "q": "¿Puede ser peligroso?", "opts": [{"a": "No, casi no dijo nada", "ok": false, "fb": "Unos segundos de voz pueden bastar para copiarla con IA. Con números desconocidos, di poco."}, {"a": "Sí, unos segundos de voz pueden bastar", "ok": true, "fb": "¡Exacto! Unos segundos pueden bastar para copiar una voz. Con desconocidos, llamadas cortas."}]}, "task": "Cambia el saludo del buzón por uno estándar sin tu voz"},
+  {"id": "family", "name": "Familia y palabra clave", "cards": [
+   {"t": "Susto + dinero = estafa", "danger": "Los estafadores crean pánico: accidente, detención, fianza. Con IA, la llamada suena como un familiar real.", "real": 3, "todo": ["Emergencia + dinero = cuelga siempre", "Nunca des dinero a un mensajero", "La policía nunca pide dinero por teléfono"], "src": {"name": "Policía cantonal de Basilea", "url": "https://www.bs.ch/en/node/38454"}},
+   {"t": "La palabra clave familiar", "danger": "La policía, las asociaciones de consumidores y el FBI recomiendan una palabra clave secreta. Una voz clonada puede mucho, pero no conoce vuestra palabra.", "real": 3, "todo": ["Elegid una palabra juntos", "Compártela solo en persona", "Practicadla de vez en cuando, jugando"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
+  ], "story": {"text": "Suena el teléfono. «¡Mamá, he tenido un accidente! ¡Necesito 5.000 € ya o voy a la cárcel!» Suena igual que su hija.", "q": "¿Qué haces?", "opts": [{"a": "Ir al banco a por el dinero", "ok": false, "fb": "Eso es justo lo que buscan los estafadores. Emergencia más petición de dinero: cuelga y llama tú."}, {"a": "Colgar y llamar yo a mi hija", "ok": true, "fb": "¡Perfecto! Llama al número que conoces. Con una palabra clave es aún más rápido."}]}, "task": "Acuerda hoy una palabra clave con tu familia"},
+  {"id": "photos", "name": "Fotos y dedos", "cards": [
+   {"t": "El signo de la paz", "danger": "Investigadores japoneses reconstruyeron huellas dactilares a partir de una foto hecha a tres metros, con buen enfoque y mucha luz.", "real": 1, "todo": ["No muestres las yemas de frente en fotos", "No publiques fotos de manos en alta resolución", "Protege tus cuentas importantes también con PIN"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
+  ], "story": {"text": "Lena publica una foto de vacaciones riéndose y haciendo el signo de la paz. La foto es muy nítida.", "q": "¿Se podría usar mal?", "opts": [{"a": "No, es solo una foto", "ok": false, "fb": "Se han reconstruido huellas a partir de fotos así. Es raro, pero posible."}, {"a": "Sí, quizá las huellas", "ok": true, "fb": "¡Correcto! Las fotos muy nítidas pueden revelar huellas. Raro, pero fácil de evitar."}]}, "task": "Revisa tus fotos públicas: ¿se ven nítidas las yemas de los dedos?"},
+  {"id": "signature", "name": "Firma", "cards": [
+   {"t": "Firmar en una pantalla", "danger": "En la pantalla ves dónde firmas, pero no qué. Asociaciones de consumidores alemanas informan de contratos colados en tienda.", "real": 3, "todo": ["Pide ver el texto completo antes", "Llévate una copia o pídela por correo", "Nunca firmes con prisas"], "src": {"name": "Verbraucherzentrale Brandenburg vía utopia.de", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
+   {"t": "Tu firma en internet", "danger": "Las fotos de documentos firmados se pueden copiar digitalmente en otros documentos. Ni siquiera hace falta IA.", "real": 2, "todo": ["No publiques fotos de documentos firmados", "Envía escaneos solo por canales seguros", "Revisa tus extractos por contratos desconocidos"], "src": {"name": "fynk – falsificación de firmas", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
+  ], "story": {"text": "En la tienda de móviles, a Peter le piden firmar en una pantalla. El vendedor dice: «Es solo una confirmación, aquí, rápido».", "q": "¿Qué debería hacer Peter?", "opts": [{"a": "Firmar, el vendedor sabe", "ok": false, "fb": "En la pantalla no ves qué firmas. Así a veces se cuelan contratos."}, {"a": "Pedir ver todo el texto antes", "ok": true, "fb": "¡Exacto! Pide verlo todo o llévate una copia a casa. Una tienda seria no pondrá problemas."}]}, "task": "Revisa tu extracto bancario por contratos que no conoces"}
+ ],
+ "whatWouldYouDo": "¿Qué harías tú?",
+ "doItNow": "Hazlo ahora",
+ "taskDone": "¡Hecho!",
+ "readAloud": "Leer en voz alta",
+ "stop": "Parar",
+ "bigText": "Letra grande",
+ "shield": "Tu escudo",
+ "level": "Nivel",
+ "levelNames": ["Novato", "Atento", "Alerta", "Protegido", "KInmune"],
+ "qrTitle": "Pasar la app",
+ "qrText": "Que la otra persona escanee este código con la cámara del móvil.",
+ "qrButton": "Mostrar código QR",
+ "close": "Cerrar",
+ "points": "puntos"
+}

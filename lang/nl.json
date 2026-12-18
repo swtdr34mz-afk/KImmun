@@ -1,0 +1,89 @@
+{
+ "langName": "Nederlands",
+ "tagline": "Bescherm jezelf tegen AI-trucs",
+ "scoreTitle": "Je bent",
+ "scoreSuffix": "KImmuun",
+ "scoreNone": "Doe de check en ontdek hoe KImmuun je bent.",
+ "scoreWeak": "Een paar gewoontes maken je kwetsbaar. De hoofdstukken laten zien wat je kunt veranderen.",
+ "scoreGood": "Sterk! Kijk toch even in de hoofdstukken – AI-trucs veranderen voortdurend.",
+ "startCheck": "Check in 2 minuten",
+ "redoCheck": "Check opnieuw doen",
+ "chapters": "Hoofdstukken",
+ "statusNew": "Nieuw",
+ "statusDone": "Klaar",
+ "back": "Terug",
+ "next": "Verder",
+ "finish": "Klaar",
+ "danger": "Het risico",
+ "howReal": "Hoe echt is dit vandaag?",
+ "real1": "In het lab aangetoond · zelden in het dagelijks leven",
+ "real2": "In studies aangetoond · losse gevallen",
+ "real3": "Gebeurt al · veel gevallen",
+ "fromToday": "Vanaf vandaag",
+ "source": "Bron",
+ "card": "Kaart",
+ "yes": "Ja",
+ "no": "Nee",
+ "question": "Vraag",
+ "share": "Delen",
+ "shareTitle": "Wist je dat?",
+ "shareFact": "Een paar seconden van je stem zijn genoeg om hem met AI na te maken.",
+ "shareText": "Ik ben {score} % KImmuun. En jij? Doe de check:",
+ "shareTextNoScore": "Weet jij wat AI al kan? Doe de check:",
+ "shareButton": "Delen met familie",
+ "copied": "Link gekopieerd",
+ "codeTitle": "Familie-codewoord",
+ "codeText": "Spreek een woord af dat alleen jullie familie kent. Belt iemand in paniek en vraagt om geld, vraag dan naar het woord. Kent hij het niet: ophangen en zelf terugbellen.",
+ "codeIdea": "Idee voor een codewoord",
+ "codeNew": "Ander voorstel",
+ "codeNote": "Wordt nergens opgeslagen. Vertel het je familie persoonlijk, nooit via chat.",
+ "codeWords": ["Vuurtoren", "Regenlaarzen", "Pannenkoek", "Wolkenkrabber", "Maanraket", "Pompoensoep", "Zeepaardje", "Fietsbel", "Vlinder", "Egel"],
+ "footer": "Gratis · geen account · er verlaat geen data je telefoon",
+ "language": "Taal",
+ "quiz": [
+  {"q": "Typ je je pincode bij de automaat of kassa zonder af te schermen?", "bad": "yes", "ch": "typing"},
+  {"q": "Heeft je voicemail een begroeting met je eigen stem?", "bad": "yes", "ch": "voice"},
+  {"q": "Staan er openbare video's of spraakberichten met je stem online?", "bad": "yes", "ch": "voice"},
+  {"q": "Hebben jullie in de familie een codewoord voor noodgevallen?", "bad": "no", "ch": "family"},
+  {"q": "Zou je meteen geld sturen als je kind huilend belt?", "bad": "yes", "ch": "family"},
+  {"q": "Post je foto's waarop je vingertoppen scherp te zien zijn (bijv. peace-teken)?", "bad": "yes", "ch": "photos"},
+  {"q": "Teken je op het scherm in de winkel zonder de tekst eerst te lezen?", "bad": "yes", "ch": "signature"},
+  {"q": "Typ je wachtwoorden met je microfoon aan tijdens een videogesprek?", "bad": "yes", "ch": "typing"}
+ ],
+ "chapterList": [
+  {"id": "typing", "name": "Pincode & toetsenbord", "cards": [
+   {"t": "Pincode afschermen", "danger": "Onderzoekers trainden een AI met video's van afgeschermde pincodes. Die raadde 41 % van de 4-cijferige codes in drie pogingen – alleen uit de handbewegingen.", "real": 2, "todo": ["Scherm het hele toetsenbord af, niet alleen je vingers", "Betaal contactloos waar het kan", "Let op vreemde onderdelen aan de automaat"], "src": {"name": "Universiteit van Padua, 2021", "url": "https://www.unipd.it/node/83381"}},
+   {"t": "Warmte verraadt je", "danger": "Na het typen blijft warmte op de toetsen. Een AI van de Universiteit van Glasgow las 86 % van de wachtwoorden uit warmtebeelden die binnen 20 seconden waren gemaakt.", "real": 1, "todo": ["Gebruik lange wachtwoorden", "Vingerafdruk of gezicht in plaats van een code", "Leg na het typen je hand op het toetsenbord"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
+   {"t": "De microfoon luistert mee", "danger": "Britse onderzoekers leerden een AI toetsen te herkennen aan het geluid: 95 % raak via een telefoon ernaast, 93 % via Zoom.", "real": 1, "todo": ["Microfoon uit als je in een gesprek wachtwoorden typt", "Gebruik een wachtwoordmanager", "Zet tweestapsverificatie aan"], "src": {"name": "Durham, Surrey & Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
+  ], "story": {"text": "Erika haalt geld bij de automaat. Ze houdt haar linkerhand boven haar rechterhand terwijl ze haar pincode intypt.", "q": "Is haar pincode zo veilig?", "opts": [{"a": "Ja, haar hand bedekt alles", "ok": false, "fb": "Niet helemaal. Een AI kan veel pincodes raden uit alleen de handbewegingen. Beter: het hele toetsenbord afschermen."}, {"a": "Niet helemaal", "ok": true, "fb": "Klopt! De handbeweging verraadt veel. Scherm het hele toetsenbord af of betaal contactloos."}]}, "task": "Kijk of je bij de kassa contactloos kunt betalen"},
+  {"id": "voice", "name": "Je stem", "cards": [
+   {"t": "Drie seconden is genoeg", "danger": "Onderzoekers van McAfee maakten met maar drie seconden audio een stemkopie die voor 85 % overeenkwam. Gratis tools hiervoor staan online.", "real": 3, "todo": ["Voicemailbegroeting zonder je eigen stem", "Denk na voor je video's met je stem post", "Praat kort met onbekenden aan de telefoon"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
+   {"t": "Een bekende stem is geen bewijs", "danger": "De Duitse politie meldt belletjes waarin een AI-stem klonk als de dochter van het slachtoffer en er 45.000 euro werd gevraagd.", "real": 3, "todo": ["Hang altijd op als er geld gevraagd wordt", "Bel zelf terug op het bekende nummer", "Vraag naar het codewoord (hoofdstuk Familie)"], "src": {"name": "TECHBOOK / politie, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
+  ], "story": {"text": "Klaus wordt gebeld. Hij zegt alleen: „Hallo, met wie?” Stilte, dan wordt er opgehangen.", "q": "Kan dit gevaarlijk zijn?", "opts": [{"a": "Nee, hij zei bijna niets", "ok": false, "fb": "Een paar seconden stem kan al genoeg zijn om die met AI na te maken. Zeg weinig tegen onbekende bellers."}, {"a": "Ja, een paar seconden kan genoeg zijn", "ok": true, "fb": "Precies! Een paar seconden kan genoeg zijn. Houd gesprekken met onbekende nummers kort."}]}, "task": "Zet je voicemail op een standaardbegroeting zonder je stem"},
+  {"id": "family", "name": "Familie & codewoord", "cards": [
+   {"t": "Schrik + geld = oplichting", "danger": "Oplichters zorgen voor paniek: ongeluk, arrestatie, borg. Met AI klinkt het telefoontje als een echt familielid.", "real": 3, "todo": ["Noodgeval + geld = altijd ophangen", "Geef nooit geld aan een koerier", "De politie vraagt nooit geld via de telefoon"], "src": {"name": "Kantonpolitie Basel-Stadt", "url": "https://www.bs.ch/en/node/38454"}},
+   {"t": "Het familie-codewoord", "danger": "Politie, consumentenorganisaties en de FBI raden een geheim codewoord aan. Een gekloonde stem kan veel, maar jullie woord kent hij niet.", "real": 3, "todo": ["Kies samen een woord", "Vertel het alleen persoonlijk", "Overhoor elkaar af en toe, speels"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
+  ], "story": {"text": "De telefoon gaat. „Mam, ik heb een ongeluk gehad! Ik heb nu 5.000 euro nodig, anders moet ik de cel in!” Het klinkt precies als haar dochter.", "q": "Wat doe je?", "opts": [{"a": "Meteen naar de bank en geld halen", "ok": false, "fb": "Daar rekenen oplichters op. Noodgeval plus geld vragen betekent altijd: ophangen en zelf terugbellen."}, {"a": "Ophangen en mijn dochter zelf bellen", "ok": true, "fb": "Perfect! Bel het nummer dat je kent. Met een codewoord gaat het nog sneller."}]}, "task": "Spreek vandaag met je familie een codewoord af"},
+  {"id": "photos", "name": "Foto's & vingers", "cards": [
+   {"t": "Het peace-teken", "danger": "Japanse onderzoekers maakten vingerafdrukken na uit een foto die op drie meter afstand was gemaakt – scherp en met veel licht.", "real": 1, "todo": ["Laat je vingertoppen niet recht van voren zien", "Post geen handfoto's in hoge resolutie", "Beveilig belangrijke accounts ook met een pincode"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
+  ], "story": {"text": "Lena post een vakantiefoto, lachend met een peace-teken. De foto is haarscherp.", "q": "Kan iemand dit misbruiken?", "opts": [{"a": "Nee, het is maar een foto", "ok": false, "fb": "Uit zulke foto's zijn vingerafdrukken nagemaakt. Zeldzaam, maar mogelijk."}, {"a": "Ja, misschien de vingerafdrukken", "ok": true, "fb": "Klopt! Heel scherpe foto's kunnen vingerafdrukken verraden. Zeldzaam, maar makkelijk te voorkomen."}]}, "task": "Bekijk je openbare foto's: zijn je vingertoppen scherp te zien?"},
+  {"id": "signature", "name": "Handtekening", "cards": [
+   {"t": "Tekenen op een scherm", "danger": "Op het scherm zie je waar je tekent, maar niet wat. Duitse consumentenorganisaties melden dat in winkels contracten worden ondergeschoven.", "real": 3, "todo": ["Vraag eerst de volledige tekst", "Neem een kopie mee of vraag die per mail", "Teken nooit onder tijdsdruk"], "src": {"name": "Verbraucherzentrale Brandenburg (utopia.de)", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
+   {"t": "Je handtekening online", "danger": "Foto's van ondertekende documenten kunnen digitaal in andere documenten worden gekopieerd. Daar is zelfs geen AI voor nodig.", "real": 2, "todo": ["Post geen foto's van ondertekende documenten", "Stuur scans alleen via veilige kanalen", "Controleer afschriften op onbekende contracten"], "src": {"name": "fynk – handtekeningvervalsing", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
+  ], "story": {"text": "In de telefoonwinkel moet Peter tekenen op een scherm. De verkoper zegt: „Is alleen een bevestiging, snel hier.”", "q": "Wat moet Peter doen?", "opts": [{"a": "Tekenen, de verkoper weet het wel", "ok": false, "fb": "Op het scherm zie je niet wat je tekent. Zo worden soms contracten ondergeschoven."}, {"a": "Eerst de hele tekst laten zien", "ok": true, "fb": "Precies! Laat alles zien of neem een kopie mee naar huis. Een betrouwbare winkel vindt dat prima."}]}, "task": "Controleer je bankafschrift op contracten die je niet kent"}
+ ],
+ "whatWouldYouDo": "Wat zou jij doen?",
+ "doItNow": "Doe het nu",
+ "taskDone": "Gedaan!",
+ "readAloud": "Voorlezen",
+ "stop": "Stop",
+ "bigText": "Grote letters",
+ "shield": "Je schild",
+ "level": "Niveau",
+ "levelNames": ["Nieuwkomer", "Oplettend", "Alert", "Beschermd", "KImmuun"],
+ "qrTitle": "App doorgeven",
+ "qrText": "Laat de ander deze code scannen met de camera van de telefoon.",
+ "qrButton": "QR-code tonen",
+ "close": "Sluiten",
+ "points": "punten"
+}
