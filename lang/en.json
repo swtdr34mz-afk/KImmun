@@ -55,42 +55,114 @@
   {
    "q": "Do you type your PIN at ATMs or checkouts without covering it?",
    "bad": "yes",
-   "ch": "typing"
+   "ch": "typing",
+   "why": "AI can guess PINs from hand movements on video – and cameras are almost everywhere.",
+   "fix": "Cover the whole keypad or pay contactless."
   },
   {
    "q": "Is your voicemail greeting recorded in your own voice?",
    "bad": "yes",
-   "ch": "voice"
+   "ch": "voice",
+   "why": "Your greeting is a ready-made voice sample anyone who calls can record.",
+   "fix": "Switch to a standard greeting without your voice."
   },
   {
    "q": "Are there public videos or voice messages of you online?",
    "bad": "yes",
-   "ch": "voice"
+   "ch": "voice",
+   "why": "A few seconds from a video are enough to copy your voice with AI.",
+   "fix": "Make videos with your voice visible to friends only."
   },
   {
    "q": "Does your family have a code word for emergencies?",
    "bad": "no",
-   "ch": "family"
+   "ch": "family",
+   "why": "Without a code word you can't check on the phone whether it's really your relative.",
+   "fix": "Agree on a word together today and only share it in person."
   },
   {
    "q": "Would you send money right away if your child called you crying?",
    "bad": "yes",
-   "ch": "family"
+   "ch": "family",
+   "why": "Scammers rely on panic. With AI the call sounds completely real.",
+   "fix": "Hang up and call back on the number you know."
   },
   {
    "q": "Do you post photos where your fingertips are sharp (e.g. peace sign)?",
    "bad": "yes",
-   "ch": "photos"
+   "ch": "photos",
+   "why": "Fingerprints can be recreated from very sharp photos.",
+   "fix": "Don't point your fingertips straight at the camera."
   },
   {
    "q": "Do you sign store signature pads without reading the text first?",
    "bad": "yes",
-   "ch": "signature"
+   "ch": "signature",
+   "why": "On a pad you can't see what you sign – that's how contracts get slipped in.",
+   "fix": "Ask to see the full text first or request a copy."
   },
   {
    "q": "Do you type passwords while your mic is on in a video call?",
    "bad": "yes",
-   "ch": "typing"
+   "ch": "typing",
+   "why": "AI can recognise keys by their sound – even over a video call.",
+   "fix": "Mute your mic or use a password manager."
+  },
+  {
+   "q": "Would you trust a video call just because you recognise the face?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Faces and voices can now be faked live. One company lost about 25 million dollars this way in 2024.",
+   "fix": "When money or secrets are involved, hang up and check via a number you know."
+  },
+  {
+   "q": "Would you trust an investment a celebrity recommends in a video?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Fake celebrity videos are among the most common AI scams.",
+   "fix": "Never invest through ads – ask your bank or a consumer advice centre."
+  },
+  {
+   "q": "Do you tap links in texts or WhatsApp about parcels, banks or authorities?",
+   "bad": "yes",
+   "ch": "",
+   "why": "With AI, scam messages are flawless and personal – they're hard to spot.",
+   "fix": "Never tap the link. Open the app or website yourself."
+  },
+  {
+   "q": "Are your birthday, pet's name or hometown public on your profile?",
+   "bad": "yes",
+   "ch": "",
+   "why": "AI collects data like this in seconds and builds convincing scam messages from it.",
+   "fix": "Set your profile to private and remove personal details."
+  },
+  {
+   "q": "Do you use the same password for several accounts?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "When one service is hacked, programs automatically try that password everywhere.",
+   "fix": "Use a password manager – it remembers everything for you."
+  },
+  {
+   "q": "Is two-factor login turned on for your email account?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "Your email can be used to reset almost all your other passwords.",
+   "fix": "Turn on two-factor login in the settings."
+  },
+  {
+   "q": "Would you read out a confirmation code if your 'bank' called and asked for it?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Real banks never ask for codes. Whoever has the code has your account.",
+   "fix": "Hang up and call your bank yourself on the number you know."
+  },
+  {
+   "q": "Do you enter passwords, bank details or ID numbers into AI chats?",
+   "bad": "yes",
+   "ch": "",
+   "why": "What you type can be stored, and fake AI apps collect exactly this kind of data.",
+   "fix": "Never enter data like this into a chat."
   }
  ],
  "chapterList": [
@@ -369,5 +441,14 @@
  "qrText": "Let the other person scan this code with their phone camera.",
  "qrButton": "Show QR code",
  "close": "Close",
- "points": "points"
+ "points": "points",
+ "reviewTitle": "Your results",
+ "reviewIntro": "Let's go through your answers together.",
+ "riskTitle": "Things to change",
+ "whyBad": "Why this is risky",
+ "doInstead": "What to do instead",
+ "goodTitle": "You're already protected here",
+ "seeReview": "See results",
+ "toHome": "Back to start",
+ "yourAnswer": "Your answer"
 }

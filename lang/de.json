@@ -55,42 +55,114 @@
   {
    "q": "Tippst du deine PIN am Automaten oder an der Kasse ohne Sichtschutz ein?",
    "bad": "yes",
-   "ch": "typing"
+   "ch": "typing",
+   "why": "KI kann PINs aus Handbewegungen auf Videos erraten – und Kameras hängen fast überall.",
+   "fix": "Das ganze Tastenfeld abdecken oder kontaktlos bezahlen."
   },
   {
    "q": "Hast du eine Mailbox-Ansage mit deiner eigenen Stimme?",
    "bad": "yes",
-   "ch": "voice"
+   "ch": "voice",
+   "why": "Deine Ansage ist eine fertige Stimmprobe, die jeder Anrufer aufnehmen kann.",
+   "fix": "Eine Standard-Ansage ohne deine Stimme einstellen."
   },
   {
    "q": "Sind öffentliche Videos oder Sprachnachrichten mit deiner Stimme im Netz?",
    "bad": "yes",
-   "ch": "voice"
+   "ch": "voice",
+   "why": "Wenige Sekunden aus einem Video reichen, um deine Stimme mit KI zu kopieren.",
+   "fix": "Videos mit deiner Stimme nur für Freunde sichtbar machen."
   },
   {
    "q": "Habt ihr in der Familie ein Codewort für Notfälle?",
    "bad": "no",
-   "ch": "family"
+   "ch": "family",
+   "why": "Ohne Codewort kannst du am Telefon nicht prüfen, ob wirklich dein Angehöriger spricht.",
+   "fix": "Heute gemeinsam ein Wort festlegen und es nur persönlich weitersagen."
   },
   {
    "q": "Würdest du sofort Geld schicken, wenn dein Kind weinend anruft?",
    "bad": "yes",
-   "ch": "family"
+   "ch": "family",
+   "why": "Betrüger setzen auf Panik. Mit KI klingt der Anruf täuschend echt.",
+   "fix": "Auflegen und selbst unter der bekannten Nummer zurückrufen."
   },
   {
    "q": "Postest du Fotos, auf denen deine Fingerspitzen scharf zu sehen sind (z. B. Peace-Zeichen)?",
    "bad": "yes",
-   "ch": "photos"
+   "ch": "photos",
+   "why": "Aus sehr scharfen Fotos lassen sich Fingerabdrücke nachbauen.",
+   "fix": "Fingerspitzen nicht frontal in die Kamera halten."
   },
   {
    "q": "Unterschreibst du auf dem Pad im Laden, ohne den Text vorher gelesen zu haben?",
    "bad": "yes",
-   "ch": "signature"
+   "ch": "signature",
+   "why": "Auf dem Pad siehst du nicht, was du unterschreibst – so werden Verträge untergeschoben.",
+   "fix": "Erst den ganzen Text zeigen lassen oder eine Kopie verlangen."
   },
   {
    "q": "Tippst du Passwörter, während in einem Videocall dein Mikro an ist?",
    "bad": "yes",
-   "ch": "typing"
+   "ch": "typing",
+   "why": "KI erkennt Tasten am Klang – sogar über einen Videocall.",
+   "fix": "Mikro stumm schalten oder einen Passwort-Manager nutzen."
+  },
+  {
+   "q": "Würdest du einem Videoanruf glauben, nur weil du das Gesicht erkennst?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Gesichter und Stimmen lassen sich heute live fälschen. Eine Firma verlor so 2024 rund 25 Millionen Dollar.",
+   "fix": "Bei Geld oder Geheimnissen auflegen und über eine bekannte Nummer nachfragen."
+  },
+  {
+   "q": "Würdest du einer Geldanlage vertrauen, die ein bekannter Promi im Video empfiehlt?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Gefälschte Promi-Videos gehören zu den häufigsten Betrugsmaschen mit KI.",
+   "fix": "Nie über Werbung investieren – bei deiner Bank oder Verbraucherzentrale nachfragen."
+  },
+  {
+   "q": "Klickst du auf Links in SMS oder WhatsApp zu Paketen, Bank oder Behörden?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Mit KI sind Betrugsnachrichten fehlerfrei und persönlich – man erkennt sie kaum noch.",
+   "fix": "Nie auf den Link tippen. Die App oder Webseite selbst öffnen."
+  },
+  {
+   "q": "Stehen Geburtstag, Haustiername oder Wohnort öffentlich in deinem Profil?",
+   "bad": "yes",
+   "ch": "",
+   "why": "KI sammelt solche Daten in Sekunden und baut daraus glaubwürdige Betrugsnachrichten.",
+   "fix": "Profil auf privat stellen und persönliche Angaben entfernen."
+  },
+  {
+   "q": "Nutzt du dasselbe Passwort für mehrere Konten?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Wird ein Dienst gehackt, probieren Programme das Passwort automatisch überall aus.",
+   "fix": "Einen Passwort-Manager nutzen – er merkt sich alles für dich."
+  },
+  {
+   "q": "Ist bei deinem E-Mail-Konto die Zwei-Faktor-Anmeldung eingeschaltet?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "Über dein E-Mail-Konto lassen sich fast alle anderen Passwörter zurücksetzen.",
+   "fix": "In den Einstellungen die Zwei-Faktor-Anmeldung einschalten."
+  },
+  {
+   "q": "Würdest du einen Bestätigungscode vorlesen, wenn angeblich deine Bank anruft?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Echte Banken fragen nie nach Codes. Wer den Code hat, hat dein Konto.",
+   "fix": "Auflegen und die Bank selbst unter der bekannten Nummer anrufen."
+  },
+  {
+   "q": "Gibst du Passwörter, Kontodaten oder Ausweisnummern in KI-Chats ein?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Eingaben können gespeichert werden, und gefälschte KI-Apps sammeln genau solche Daten.",
+   "fix": "Solche Daten nie in einen Chat eingeben."
   }
  ],
  "chapterList": [
@@ -369,5 +441,14 @@
  "qrText": "Lass die andere Person diesen Code mit der Handy-Kamera scannen.",
  "qrButton": "QR-Code zeigen",
  "close": "Schließen",
- "points": "Punkte"
+ "points": "Punkte",
+ "reviewTitle": "Deine Auswertung",
+ "reviewIntro": "Lass uns deine Antworten zusammen durchgehen.",
+ "riskTitle": "Hier solltest du etwas ändern",
+ "whyBad": "Warum das riskant ist",
+ "doInstead": "So geht's besser",
+ "goodTitle": "Hier bist du schon geschützt",
+ "seeReview": "Auswertung ansehen",
+ "toHome": "Zur Startseite",
+ "yourAnswer": "Deine Antwort"
 }

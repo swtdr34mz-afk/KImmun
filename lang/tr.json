@@ -37,40 +37,390 @@
  "codeIdea": "Parola önerisi",
  "codeNew": "Başka öneri",
  "codeNote": "Hiçbir yere kaydedilmez. Ailene yüz yüze söyle, asla mesajla değil.",
- "codeWords": ["Deniz feneri", "Yağmur çizmesi", "Krep", "Gökdelen", "Ay roketi", "Balkabağı çorbası", "Denizatı", "Bisiklet zili", "Kelebek", "Kirpi"],
+ "codeWords": [
+  "Deniz feneri",
+  "Yağmur çizmesi",
+  "Krep",
+  "Gökdelen",
+  "Ay roketi",
+  "Balkabağı çorbası",
+  "Denizatı",
+  "Bisiklet zili",
+  "Kelebek",
+  "Kirpi"
+ ],
  "footer": "Ücretsiz · hesapsız · hiçbir veri telefonundan çıkmaz",
  "language": "Dil",
  "quiz": [
-  {"q": "ATM'de veya kasada şifreni kapatmadan mı giriyorsun?", "bad": "yes", "ch": "typing"},
-  {"q": "Sesli mesaj karşılaman kendi sesinle mi?", "bad": "yes", "ch": "voice"},
-  {"q": "İnternette sesinin olduğu herkese açık video veya sesli mesajlar var mı?", "bad": "yes", "ch": "voice"},
-  {"q": "Ailenizin acil durumlar için bir parolası var mı?", "bad": "no", "ch": "family"},
-  {"q": "Çocuğun ağlayarak arasa hemen para gönderir miydin?", "bad": "yes", "ch": "family"},
-  {"q": "Parmak uçlarının net göründüğü fotoğraflar paylaşıyor musun (ör. zafer işareti)?", "bad": "yes", "ch": "photos"},
-  {"q": "Mağazadaki imza ekranına metni okumadan mı imza atıyorsun?", "bad": "yes", "ch": "signature"},
-  {"q": "Görüntülü görüşmede mikrofon açıkken şifre yazıyor musun?", "bad": "yes", "ch": "typing"}
+  {
+   "q": "ATM'de veya kasada şifreni kapatmadan mı giriyorsun?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Yapay zekâ videodaki el hareketlerinden şifre tahmin edebilir ve kameralar neredeyse her yerde.",
+   "fix": "Tüm tuş takımını kapat ya da temassız öde."
+  },
+  {
+   "q": "Sesli mesaj karşılaman kendi sesinle mi?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Karşılaman, arayan herkesin kaydedebileceği hazır bir ses örneği.",
+   "fix": "Sesin olmadan standart bir karşılama kullan."
+  },
+  {
+   "q": "İnternette sesinin olduğu herkese açık video veya sesli mesajlar var mı?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Bir videodan birkaç saniye, sesini yapay zekâyla kopyalamaya yeter.",
+   "fix": "Sesli videolarını sadece arkadaşlarına açık yap."
+  },
+  {
+   "q": "Ailenizin acil durumlar için bir parolası var mı?",
+   "bad": "no",
+   "ch": "family",
+   "why": "Parola olmadan telefonda gerçekten yakının olup olmadığını kontrol edemezsin.",
+   "fix": "Bugün birlikte bir kelime belirleyin ve sadece yüz yüze paylaşın."
+  },
+  {
+   "q": "Çocuğun ağlayarak arasa hemen para gönderir miydin?",
+   "bad": "yes",
+   "ch": "family",
+   "why": "Dolandırıcılar paniğe güvenir. Yapay zekâyla arama tamamen gerçek gibi duyulur.",
+   "fix": "Kapat ve bildiğin numaradan sen geri ara."
+  },
+  {
+   "q": "Parmak uçlarının net göründüğü fotoğraflar paylaşıyor musun (ör. zafer işareti)?",
+   "bad": "yes",
+   "ch": "photos",
+   "why": "Çok net fotoğraflardan parmak izleri yeniden oluşturulabilir.",
+   "fix": "Parmak uçlarını doğrudan kameraya tutma."
+  },
+  {
+   "q": "Mağazadaki imza ekranına metni okumadan mı imza atıyorsun?",
+   "bad": "yes",
+   "ch": "signature",
+   "why": "Ekranda neyi imzaladığını görmezsin – sözleşmeler böyle yutturulur.",
+   "fix": "Önce tüm metni ya da bir kopyasını iste."
+  },
+  {
+   "q": "Görüntülü görüşmede mikrofon açıkken şifre yazıyor musun?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Yapay zekâ tuşları sesinden tanır – görüntülü görüşmede bile.",
+   "fix": "Mikrofonu kapat ya da şifre yöneticisi kullan."
+  },
+  {
+   "q": "Sadece yüzü tanıdığın için bir görüntülü aramaya inanır mıydın?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Yüzler ve sesler artık canlı olarak taklit edilebiliyor. Bir şirket 2024'te bu yolla yaklaşık 25 milyon dolar kaybetti.",
+   "fix": "Para ya da gizli bilgi söz konusuysa kapat ve bilinen bir numaradan teyit et."
+  },
+  {
+   "q": "Ünlü birinin videoda önerdiği bir yatırıma güvenir miydin?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Sahte ünlü videoları en yaygın yapay zekâ dolandırıcılıklarından biri.",
+   "fix": "Asla reklam üzerinden yatırım yapma; bankana ya da tüketici derneğine sor."
+  },
+  {
+   "q": "Kargo, banka ya da resmî kurumlarla ilgili SMS veya WhatsApp linklerine tıklıyor musun?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Yapay zekâyla sahte mesajlar kusursuz ve kişisel – fark etmek çok zor.",
+   "fix": "Linke asla dokunma. Uygulamayı ya da siteyi kendin aç."
+  },
+  {
+   "q": "Doğum günün, evcil hayvanının adı ya da şehrin profilinde herkese açık mı?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Yapay zekâ bu bilgileri saniyeler içinde toplar ve inandırıcı dolandırıcılık mesajları yazar.",
+   "fix": "Profilini gizli yap ve kişisel bilgileri kaldır."
+  },
+  {
+   "q": "Birden fazla hesapta aynı şifreyi mi kullanıyorsun?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Bir hizmet hacklenince programlar o şifreyi otomatik olarak her yerde dener.",
+   "fix": "Şifre yöneticisi kullan – her şeyi senin yerine hatırlar."
+  },
+  {
+   "q": "E-posta hesabında iki adımlı doğrulama açık mı?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "E-postan üzerinden diğer şifrelerinin neredeyse hepsi sıfırlanabilir.",
+   "fix": "Ayarlardan iki adımlı doğrulamayı aç."
+  },
+  {
+   "q": "Bankan olduğunu söyleyen biri arayıp sorarsa onay kodunu okur muydun?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Gerçek bankalar asla kod istemez. Kodu alan, hesabını alır.",
+   "fix": "Kapat ve bankayı bildiğin numaradan sen ara."
+  },
+  {
+   "q": "Yapay zekâ sohbetlerine şifre, banka bilgisi ya da kimlik numarası yazıyor musun?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Yazdıkların kaydedilebilir ve sahte yapay zekâ uygulamaları tam da bu bilgileri toplar.",
+   "fix": "Bu tür bilgileri asla bir sohbete yazma."
+  }
  ],
  "chapterList": [
-  {"id": "typing", "name": "Şifre ve klavye", "cards": [
-   {"t": "Şifreyi elinle kapatmak", "danger": "Araştırmacılar bir yapay zekâyı, el ile kapatılarak girilen şifre videolarıyla eğitti. 4 haneli şifrelerin %41'ini üç denemede, sadece el hareketlerinden tahmin etti.", "real": 2, "todo": ["Sadece parmakları değil, tüm tuş takımını kapat", "Mümkünse temassız öde", "ATM'deki garip parçalara dikkat et"], "src": {"name": "Padova Üniversitesi, 2021", "url": "https://www.unipd.it/node/83381"}},
-   {"t": "Isı seni ele verir", "danger": "Yazdıktan sonra tuşlarda ısı kalır. Glasgow Üniversitesi'nin yapay zekâsı, 20 saniye içinde çekilen termal görüntülerden şifrelerin %86'sını okudu.", "real": 1, "todo": ["Uzun şifreler kullan", "Kod yerine parmak izi veya yüz tanıma kullan", "Yazdıktan sonra elini tuşlara koy"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
-   {"t": "Mikrofon dinliyor", "danger": "İngiliz araştırmacılar bir yapay zekâya tuşları sesinden tanımayı öğretti: yandaki telefonla %95, Zoom üzerinden %93 isabet.", "real": 1, "todo": ["Görüşmede şifre yazarken mikrofonu kapat", "Şifre yöneticisi kullan", "İki adımlı doğrulamayı aç"], "src": {"name": "Durham, Surrey ve Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
-  ], "story": {"text": "Erika ATM'den para çekiyor. Şifresini girerken sol elini sağ elinin üstünde tutuyor.", "q": "Şifresi böyle güvende mi?", "opts": [{"a": "Evet, eli her şeyi kapatıyor", "ok": false, "fb": "Tam olarak değil. Yapay zekâ birçok şifreyi sadece el hareketlerinden tahmin edebilir. Daha iyisi: tüm tuş takımını kapat."}, {"a": "Tam olarak değil", "ok": true, "fb": "Doğru! El hareketi çok şey ele verir. Tüm tuş takımını kapat ya da temassız öde."}]}, "task": "Kasada temassız ödeme yapıp yapamadığını kontrol et"},
-  {"id": "voice", "name": "Sesin", "cards": [
-   {"t": "Üç saniye yeter", "danger": "McAfee araştırmacıları sadece üç saniyelik sesle %85 benzerlikte bir ses kopyası elde etti. Bunun için ücretsiz araçlar internette var.", "real": 3, "todo": ["Kendi sesin olmadan sesli mesaj karşılaması kullan", "Sesli videoları paylaşmadan önce düşün", "Yabancılarla telefonda az konuş"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
-   {"t": "Tanıdık ses kanıt değildir", "danger": "Alman polisi, bir yapay zekâ sesinin kurbanın kızı gibi konuştuğu ve 45.000 € istendiği aramalar bildiriyor.", "real": 3, "todo": ["Para istendiğinde her zaman kapat", "Bildiğin numaradan sen geri ara", "Parolayı sor (Aile bölümü)"], "src": {"name": "TECHBOOK / polis, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
-  ], "story": {"text": "Klaus'u biri arıyor. Sadece \"Alo, kim o?\" diyor. Sessizlik, sonra kapatılıyor.", "q": "Bu tehlikeli olabilir mi?", "opts": [{"a": "Hayır, neredeyse hiçbir şey söylemedi", "ok": false, "fb": "Birkaç saniyelik ses, yapay zekâyla kopyalamak için yetebilir. Bilinmeyen numaralara az konuş."}, {"a": "Evet, birkaç saniye yetebilir", "ok": true, "fb": "Aynen! Birkaç saniye bir ses kopyası için yetebilir. Bilinmeyen numaralarla kısa tut."}]}, "task": "Sesli mesaj karşılamanı standart bir karşılamayla değiştir"},
-  {"id": "family", "name": "Aile ve parola", "cards": [
-   {"t": "Şok + para = dolandırıcılık", "danger": "Dolandırıcılar panik yaratır: kaza, tutuklama, kefalet. Yapay zekâyla arama gerçek bir akraba gibi duyulur.", "real": 3, "todo": ["Acil durum + para = her zaman kapat", "Asla kuryeye para verme", "Polis telefonda asla para istemez"], "src": {"name": "Basel-Stadt kanton polisi", "url": "https://www.bs.ch/en/node/38454"}},
-   {"t": "Aile parolası", "danger": "Polis, tüketici kuruluşları ve FBI gizli bir parola öneriyor. Kopyalanmış bir ses çok şey yapabilir ama parolanızı bilmez.", "real": 3, "todo": ["Birlikte bir kelime seçin", "Sadece yüz yüze paylaş", "Ara sıra oyun gibi deneyin"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
-  ], "story": {"text": "Telefon çalıyor. \"Anne, kaza yaptım! Hemen 5.000 € lazım, yoksa hapse gireceğim!\" Ses tam olarak kızının sesi.", "q": "Ne yaparsın?", "opts": [{"a": "Hemen bankaya gidip parayı çekerim", "ok": false, "fb": "Dolandırıcıların istediği tam da bu. Acil durum ve para talebi: kapat ve sen geri ara."}, {"a": "Kapatıp kızımı kendim ararım", "ok": true, "fb": "Mükemmel! Bildiğin numarayı ara. Bir parolayla daha da hızlı olur."}]}, "task": "Bugün ailenle bir parola belirle"},
-  {"id": "photos", "name": "Fotoğraflar ve parmaklar", "cards": [
-   {"t": "Zafer işareti", "danger": "Japon araştırmacılar, üç metreden çekilmiş net ve iyi aydınlatılmış bir fotoğraftan parmak izlerini yeniden oluşturdu.", "real": 1, "todo": ["Fotoğraflarda parmak uçlarını önden gösterme", "Yüksek çözünürlüklü el fotoğraflarını paylaşma", "Önemli hesapları ayrıca şifreyle koru"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
-  ], "story": {"text": "Lena gülerek ve zafer işareti yaparak bir tatil fotoğrafı paylaşıyor. Fotoğraf çok net.", "q": "Biri bunu kötüye kullanabilir mi?", "opts": [{"a": "Hayır, sadece bir fotoğraf", "ok": false, "fb": "Böyle fotoğraflardan parmak izleri yeniden oluşturuldu. Nadir ama mümkün."}, {"a": "Evet, belki parmak izleri", "ok": true, "fb": "Doğru! Çok net fotoğraflar parmak izlerini ele verebilir. Nadir ama önlemesi kolay."}]}, "task": "Herkese açık fotoğraflarına bak: parmak uçların net görünüyor mu?"},
-  {"id": "signature", "name": "İmza", "cards": [
-   {"t": "Ekrana imza atmak", "danger": "Ekranda nereye imza attığını görürsün ama neyi imzaladığını görmezsin. Alman tüketici merkezleri mağazada sözleşme yutturulduğunu bildiriyor.", "real": 3, "todo": ["Önce tüm metni göstermelerini iste", "Bir kopya al veya e-postayla iste", "Asla baskı altında imzalama"], "src": {"name": "Verbraucherzentrale Brandenburg (utopia.de)", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
-   {"t": "İnternette imzan", "danger": "İmzalı belgelerin fotoğrafları dijital olarak başka belgelere kopyalanabilir. Bunun için yapay zekâ bile gerekmez.", "real": 2, "todo": ["İmzalı belgelerin fotoğrafını paylaşma", "Taramaları sadece güvenli yollarla gönder", "Hesap dökümünde bilmediğin sözleşmeleri kontrol et"], "src": {"name": "fynk – imza sahteciliği", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
-  ], "story": {"text": "Telefon mağazasında Peter'dan bir ekrana imza atması isteniyor. Satıcı: \"Sadece onay, hemen buraya.\"", "q": "Peter ne yapmalı?", "opts": [{"a": "İmzalamalı, satıcı bilir", "ok": false, "fb": "Ekranda neyi imzaladığını göremezsin. Sözleşmeler bazen böyle yutturulur."}, {"a": "Önce tüm metni görmek istemeli", "ok": true, "fb": "Aynen! Her şeyi göster de ya da kopyasını eve götür. Güvenilir bir mağaza sorun çıkarmaz."}]}, "task": "Hesap dökümünde tanımadığın sözleşme var mı kontrol et"}
+  {
+   "id": "typing",
+   "name": "Şifre ve klavye",
+   "cards": [
+    {
+     "t": "Şifreyi elinle kapatmak",
+     "danger": "Araştırmacılar bir yapay zekâyı, el ile kapatılarak girilen şifre videolarıyla eğitti. 4 haneli şifrelerin %41'ini üç denemede, sadece el hareketlerinden tahmin etti.",
+     "real": 2,
+     "todo": [
+      "Sadece parmakları değil, tüm tuş takımını kapat",
+      "Mümkünse temassız öde",
+      "ATM'deki garip parçalara dikkat et"
+     ],
+     "src": {
+      "name": "Padova Üniversitesi, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "Isı seni ele verir",
+     "danger": "Yazdıktan sonra tuşlarda ısı kalır. Glasgow Üniversitesi'nin yapay zekâsı, 20 saniye içinde çekilen termal görüntülerden şifrelerin %86'sını okudu.",
+     "real": 1,
+     "todo": [
+      "Uzun şifreler kullan",
+      "Kod yerine parmak izi veya yüz tanıma kullan",
+      "Yazdıktan sonra elini tuşlara koy"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "Mikrofon dinliyor",
+     "danger": "İngiliz araştırmacılar bir yapay zekâya tuşları sesinden tanımayı öğretti: yandaki telefonla %95, Zoom üzerinden %93 isabet.",
+     "real": 1,
+     "todo": [
+      "Görüşmede şifre yazarken mikrofonu kapat",
+      "Şifre yöneticisi kullan",
+      "İki adımlı doğrulamayı aç"
+     ],
+     "src": {
+      "name": "Durham, Surrey ve Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Erika ATM'den para çekiyor. Şifresini girerken sol elini sağ elinin üstünde tutuyor.",
+    "q": "Şifresi böyle güvende mi?",
+    "opts": [
+     {
+      "a": "Evet, eli her şeyi kapatıyor",
+      "ok": false,
+      "fb": "Tam olarak değil. Yapay zekâ birçok şifreyi sadece el hareketlerinden tahmin edebilir. Daha iyisi: tüm tuş takımını kapat."
+     },
+     {
+      "a": "Tam olarak değil",
+      "ok": true,
+      "fb": "Doğru! El hareketi çok şey ele verir. Tüm tuş takımını kapat ya da temassız öde."
+     }
+    ]
+   },
+   "task": "Kasada temassız ödeme yapıp yapamadığını kontrol et"
+  },
+  {
+   "id": "voice",
+   "name": "Sesin",
+   "cards": [
+    {
+     "t": "Üç saniye yeter",
+     "danger": "McAfee araştırmacıları sadece üç saniyelik sesle %85 benzerlikte bir ses kopyası elde etti. Bunun için ücretsiz araçlar internette var.",
+     "real": 3,
+     "todo": [
+      "Kendi sesin olmadan sesli mesaj karşılaması kullan",
+      "Sesli videoları paylaşmadan önce düşün",
+      "Yabancılarla telefonda az konuş"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "Tanıdık ses kanıt değildir",
+     "danger": "Alman polisi, bir yapay zekâ sesinin kurbanın kızı gibi konuştuğu ve 45.000 € istendiği aramalar bildiriyor.",
+     "real": 3,
+     "todo": [
+      "Para istendiğinde her zaman kapat",
+      "Bildiğin numaradan sen geri ara",
+      "Parolayı sor (Aile bölümü)"
+     ],
+     "src": {
+      "name": "TECHBOOK / polis, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "Klaus'u biri arıyor. Sadece \"Alo, kim o?\" diyor. Sessizlik, sonra kapatılıyor.",
+    "q": "Bu tehlikeli olabilir mi?",
+    "opts": [
+     {
+      "a": "Hayır, neredeyse hiçbir şey söylemedi",
+      "ok": false,
+      "fb": "Birkaç saniyelik ses, yapay zekâyla kopyalamak için yetebilir. Bilinmeyen numaralara az konuş."
+     },
+     {
+      "a": "Evet, birkaç saniye yetebilir",
+      "ok": true,
+      "fb": "Aynen! Birkaç saniye bir ses kopyası için yetebilir. Bilinmeyen numaralarla kısa tut."
+     }
+    ]
+   },
+   "task": "Sesli mesaj karşılamanı standart bir karşılamayla değiştir"
+  },
+  {
+   "id": "family",
+   "name": "Aile ve parola",
+   "cards": [
+    {
+     "t": "Şok + para = dolandırıcılık",
+     "danger": "Dolandırıcılar panik yaratır: kaza, tutuklama, kefalet. Yapay zekâyla arama gerçek bir akraba gibi duyulur.",
+     "real": 3,
+     "todo": [
+      "Acil durum + para = her zaman kapat",
+      "Asla kuryeye para verme",
+      "Polis telefonda asla para istemez"
+     ],
+     "src": {
+      "name": "Basel-Stadt kanton polisi",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "Aile parolası",
+     "danger": "Polis, tüketici kuruluşları ve FBI gizli bir parola öneriyor. Kopyalanmış bir ses çok şey yapabilir ama parolanızı bilmez.",
+     "real": 3,
+     "todo": [
+      "Birlikte bir kelime seçin",
+      "Sadece yüz yüze paylaş",
+      "Ara sıra oyun gibi deneyin"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "Telefon çalıyor. \"Anne, kaza yaptım! Hemen 5.000 € lazım, yoksa hapse gireceğim!\" Ses tam olarak kızının sesi.",
+    "q": "Ne yaparsın?",
+    "opts": [
+     {
+      "a": "Hemen bankaya gidip parayı çekerim",
+      "ok": false,
+      "fb": "Dolandırıcıların istediği tam da bu. Acil durum ve para talebi: kapat ve sen geri ara."
+     },
+     {
+      "a": "Kapatıp kızımı kendim ararım",
+      "ok": true,
+      "fb": "Mükemmel! Bildiğin numarayı ara. Bir parolayla daha da hızlı olur."
+     }
+    ]
+   },
+   "task": "Bugün ailenle bir parola belirle"
+  },
+  {
+   "id": "photos",
+   "name": "Fotoğraflar ve parmaklar",
+   "cards": [
+    {
+     "t": "Zafer işareti",
+     "danger": "Japon araştırmacılar, üç metreden çekilmiş net ve iyi aydınlatılmış bir fotoğraftan parmak izlerini yeniden oluşturdu.",
+     "real": 1,
+     "todo": [
+      "Fotoğraflarda parmak uçlarını önden gösterme",
+      "Yüksek çözünürlüklü el fotoğraflarını paylaşma",
+      "Önemli hesapları ayrıca şifreyle koru"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "Lena gülerek ve zafer işareti yaparak bir tatil fotoğrafı paylaşıyor. Fotoğraf çok net.",
+    "q": "Biri bunu kötüye kullanabilir mi?",
+    "opts": [
+     {
+      "a": "Hayır, sadece bir fotoğraf",
+      "ok": false,
+      "fb": "Böyle fotoğraflardan parmak izleri yeniden oluşturuldu. Nadir ama mümkün."
+     },
+     {
+      "a": "Evet, belki parmak izleri",
+      "ok": true,
+      "fb": "Doğru! Çok net fotoğraflar parmak izlerini ele verebilir. Nadir ama önlemesi kolay."
+     }
+    ]
+   },
+   "task": "Herkese açık fotoğraflarına bak: parmak uçların net görünüyor mu?"
+  },
+  {
+   "id": "signature",
+   "name": "İmza",
+   "cards": [
+    {
+     "t": "Ekrana imza atmak",
+     "danger": "Ekranda nereye imza attığını görürsün ama neyi imzaladığını görmezsin. Alman tüketici merkezleri mağazada sözleşme yutturulduğunu bildiriyor.",
+     "real": 3,
+     "todo": [
+      "Önce tüm metni göstermelerini iste",
+      "Bir kopya al veya e-postayla iste",
+      "Asla baskı altında imzalama"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg (utopia.de)",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "İnternette imzan",
+     "danger": "İmzalı belgelerin fotoğrafları dijital olarak başka belgelere kopyalanabilir. Bunun için yapay zekâ bile gerekmez.",
+     "real": 2,
+     "todo": [
+      "İmzalı belgelerin fotoğrafını paylaşma",
+      "Taramaları sadece güvenli yollarla gönder",
+      "Hesap dökümünde bilmediğin sözleşmeleri kontrol et"
+     ],
+     "src": {
+      "name": "fynk – imza sahteciliği",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Telefon mağazasında Peter'dan bir ekrana imza atması isteniyor. Satıcı: \"Sadece onay, hemen buraya.\"",
+    "q": "Peter ne yapmalı?",
+    "opts": [
+     {
+      "a": "İmzalamalı, satıcı bilir",
+      "ok": false,
+      "fb": "Ekranda neyi imzaladığını göremezsin. Sözleşmeler bazen böyle yutturulur."
+     },
+     {
+      "a": "Önce tüm metni görmek istemeli",
+      "ok": true,
+      "fb": "Aynen! Her şeyi göster de ya da kopyasını eve götür. Güvenilir bir mağaza sorun çıkarmaz."
+     }
+    ]
+   },
+   "task": "Hesap dökümünde tanımadığın sözleşme var mı kontrol et"
+  }
  ],
  "whatWouldYouDo": "Sen ne yapardın?",
  "doItNow": "Şimdi yap",
@@ -80,10 +430,25 @@
  "bigText": "Büyük yazı",
  "shield": "Kalkanın",
  "level": "Seviye",
- "levelNames": ["Yeni", "Dikkatli", "Uyanık", "Korunuyor", "KImmun"],
+ "levelNames": [
+  "Yeni",
+  "Dikkatli",
+  "Uyanık",
+  "Korunuyor",
+  "KImmun"
+ ],
  "qrTitle": "Uygulamayı paylaş",
  "qrText": "Karşındaki kişi bu kodu telefon kamerasıyla okutsun.",
  "qrButton": "QR kodu göster",
  "close": "Kapat",
- "points": "puan"
+ "points": "puan",
+ "reviewTitle": "Sonucun",
+ "reviewIntro": "Cevaplarına birlikte bakalım.",
+ "riskTitle": "Burada bir şeyi değiştirmelisin",
+ "whyBad": "Neden riskli",
+ "doInstead": "Daha iyisi şöyle",
+ "goodTitle": "Burada zaten korunuyorsun",
+ "seeReview": "Sonucu gör",
+ "toHome": "Başa dön",
+ "yourAnswer": "Cevabın"
 }

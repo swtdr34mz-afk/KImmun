@@ -37,40 +37,390 @@
  "codeIdea": "Pomysł na hasło",
  "codeNew": "Inny pomysł",
  "codeNote": "Nic nie jest zapisywane. Powiedz rodzinie osobiście, nigdy na czacie.",
- "codeWords": ["Latarnia morska", "Kalosze", "Naleśnik", "Wieżowiec", "Rakieta księżycowa", "Zupa dyniowa", "Konik morski", "Dzwonek rowerowy", "Motyl", "Jeż"],
+ "codeWords": [
+  "Latarnia morska",
+  "Kalosze",
+  "Naleśnik",
+  "Wieżowiec",
+  "Rakieta księżycowa",
+  "Zupa dyniowa",
+  "Konik morski",
+  "Dzwonek rowerowy",
+  "Motyl",
+  "Jeż"
+ ],
  "footer": "Za darmo · bez konta · żadne dane nie opuszczają telefonu",
  "language": "Język",
  "quiz": [
-  {"q": "Czy wpisujesz PIN w bankomacie lub przy kasie bez zasłaniania?", "bad": "yes", "ch": "typing"},
-  {"q": "Czy twoja poczta głosowa ma powitanie twoim głosem?", "bad": "yes", "ch": "voice"},
-  {"q": "Czy w sieci są publiczne filmy lub wiadomości głosowe z twoim głosem?", "bad": "yes", "ch": "voice"},
-  {"q": "Czy macie w rodzinie hasło na wypadek nagłych sytuacji?", "bad": "no", "ch": "family"},
-  {"q": "Czy od razu wysłałbyś pieniądze, gdyby twoje dziecko zadzwoniło z płaczem?", "bad": "yes", "ch": "family"},
-  {"q": "Czy publikujesz zdjęcia, na których opuszki palców są ostre (np. znak pokoju)?", "bad": "yes", "ch": "photos"},
-  {"q": "Czy podpisujesz się na tablecie w sklepie bez czytania tekstu?", "bad": "yes", "ch": "signature"},
-  {"q": "Czy wpisujesz hasła przy włączonym mikrofonie podczas wideorozmowy?", "bad": "yes", "ch": "typing"}
+  {
+   "q": "Czy wpisujesz PIN w bankomacie lub przy kasie bez zasłaniania?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "AI potrafi odgadnąć PIN z ruchów dłoni na nagraniu, a kamery są prawie wszędzie.",
+   "fix": "Zasłoń całą klawiaturę albo płać zbliżeniowo."
+  },
+  {
+   "q": "Czy twoja poczta głosowa ma powitanie twoim głosem?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Twoje powitanie to gotowa próbka głosu, którą każdy dzwoniący może nagrać.",
+   "fix": "Ustaw standardowe powitanie bez twojego głosu."
+  },
+  {
+   "q": "Czy w sieci są publiczne filmy lub wiadomości głosowe z twoim głosem?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Kilka sekund z filmu wystarczy, by AI skopiowała twój głos.",
+   "fix": "Ustaw filmy z twoim głosem tylko dla znajomych."
+  },
+  {
+   "q": "Czy macie w rodzinie hasło na wypadek nagłych sytuacji?",
+   "bad": "no",
+   "ch": "family",
+   "why": "Bez hasła nie sprawdzisz przez telefon, czy to naprawdę twój bliski.",
+   "fix": "Ustalcie dziś słowo i przekazujcie je tylko osobiście."
+  },
+  {
+   "q": "Czy od razu wysłałbyś pieniądze, gdyby twoje dziecko zadzwoniło z płaczem?",
+   "bad": "yes",
+   "ch": "family",
+   "why": "Oszuści grają na panice. Dzięki AI rozmowa brzmi zupełnie prawdziwie.",
+   "fix": "Rozłącz się i oddzwoń sam na znany numer."
+  },
+  {
+   "q": "Czy publikujesz zdjęcia, na których opuszki palców są ostre (np. znak pokoju)?",
+   "bad": "yes",
+   "ch": "photos",
+   "why": "Z bardzo ostrych zdjęć da się odtworzyć odciski palców.",
+   "fix": "Nie kieruj opuszków palców prosto w obiektyw."
+  },
+  {
+   "q": "Czy podpisujesz się na tablecie w sklepie bez czytania tekstu?",
+   "bad": "yes",
+   "ch": "signature",
+   "why": "Na tablecie nie widzisz, co podpisujesz – tak podsuwa się umowy.",
+   "fix": "Poproś najpierw o cały tekst lub kopię."
+  },
+  {
+   "q": "Czy wpisujesz hasła przy włączonym mikrofonie podczas wideorozmowy?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "AI rozpoznaje klawisze po dźwięku – nawet w wideorozmowie.",
+   "fix": "Wycisz mikrofon albo użyj menedżera haseł."
+  },
+  {
+   "q": "Czy uwierzyłbyś wideorozmowie tylko dlatego, że rozpoznajesz twarz?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Twarze i głosy można dziś podrabiać na żywo. Pewna firma straciła tak w 2024 r. ok. 25 mln dolarów.",
+   "fix": "Gdy chodzi o pieniądze lub tajemnice, rozłącz się i sprawdź przez znany numer."
+  },
+  {
+   "q": "Czy zaufałbyś inwestycji polecanej przez celebrytę w filmiku?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Fałszywe filmy z celebrytami to jedno z najczęstszych oszustw z AI.",
+   "fix": "Nigdy nie inwestuj przez reklamy; zapytaj w banku lub w organizacji konsumenckiej."
+  },
+  {
+   "q": "Czy klikasz linki w SMS-ach lub na WhatsAppie o paczkach, banku czy urzędach?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Dzięki AI fałszywe wiadomości są bezbłędne i osobiste – trudno je rozpoznać.",
+   "fix": "Nie klikaj linku. Otwórz aplikację lub stronę samodzielnie."
+  },
+  {
+   "q": "Czy twoje urodziny, imię zwierzaka lub miejsce zamieszkania są publiczne w profilu?",
+   "bad": "yes",
+   "ch": "",
+   "why": "AI zbiera takie dane w kilka sekund i tworzy z nich wiarygodne oszustwa.",
+   "fix": "Ustaw profil jako prywatny i usuń dane osobowe."
+  },
+  {
+   "q": "Czy używasz tego samego hasła do kilku kont?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Gdy jeden serwis zostanie zhakowany, programy automatycznie próbują tego hasła wszędzie.",
+   "fix": "Korzystaj z menedżera haseł – zapamięta wszystko za ciebie."
+  },
+  {
+   "q": "Czy masz włączone logowanie dwuetapowe na poczcie e-mail?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "Przez pocztę da się zresetować prawie wszystkie inne hasła.",
+   "fix": "Włącz je w ustawieniach."
+  },
+  {
+   "q": "Czy przeczytałbyś kod potwierdzający, gdyby rzekomo zadzwonił twój bank?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Prawdziwe banki nigdy nie pytają o kody. Kto ma kod, ma twoje konto.",
+   "fix": "Rozłącz się i sam zadzwoń do banku na znany numer."
+  },
+  {
+   "q": "Czy wpisujesz hasła, dane bankowe lub numery dokumentów do czatów z AI?",
+   "bad": "yes",
+   "ch": "",
+   "why": "To, co wpisujesz, może zostać zapisane, a fałszywe aplikacje AI zbierają właśnie takie dane.",
+   "fix": "Nigdy nie wpisuj takich danych do czatu."
+  }
  ],
  "chapterList": [
-  {"id": "typing", "name": "PIN i klawiatura", "cards": [
-   {"t": "Zasłanianie PIN-u", "danger": "Naukowcy wytrenowali AI na nagraniach zasłanianego wpisywania PIN-u. Odgadła 41 % czterocyfrowych PIN-ów w trzech próbach – tylko z ruchów dłoni.", "real": 2, "todo": ["Zasłaniaj całą klawiaturę, nie tylko palce", "Płać zbliżeniowo, gdy się da", "Uważaj na dziwne elementy na bankomacie"], "src": {"name": "Uniwersytet w Padwie, 2021", "url": "https://www.unipd.it/node/83381"}},
-   {"t": "Ciepło cię zdradza", "danger": "Po pisaniu na klawiszach zostaje ciepło. AI Uniwersytetu w Glasgow odczytała 86 % haseł z obrazów termowizyjnych wykonanych w ciągu 20 sekund.", "real": 1, "todo": ["Używaj długich haseł", "Odcisk palca lub twarz zamiast kodu", "Po wpisaniu połóż dłoń na klawiaturze"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
-   {"t": "Mikrofon słucha", "danger": "Brytyjscy naukowcy nauczyli AI rozpoznawać klawisze po dźwięku: 95 % trafień z telefonu obok, 93 % przez Zoom.", "real": 1, "todo": ["Wycisz mikrofon, gdy wpisujesz hasło", "Korzystaj z menedżera haseł", "Włącz logowanie dwuetapowe"], "src": {"name": "Durham, Surrey i Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
-  ], "story": {"text": "Erika wypłaca pieniądze z bankomatu. Wpisując PIN, trzyma lewą dłoń nad prawą.", "q": "Czy jej PIN jest tak bezpieczny?", "opts": [{"a": "Tak, dłoń wszystko zasłania", "ok": false, "fb": "Niezupełnie. AI potrafi odgadnąć wiele PIN-ów z samych ruchów dłoni. Lepiej zasłonić całą klawiaturę."}, {"a": "Nie do końca", "ok": true, "fb": "Dobrze! Ruch dłoni wiele zdradza. Zasłoń całą klawiaturę albo płać zbliżeniowo."}]}, "task": "Sprawdź, czy możesz płacić zbliżeniowo przy kasie"},
-  {"id": "voice", "name": "Twój głos", "cards": [
-   {"t": "Trzy sekundy wystarczą", "danger": "Badacze McAfee uzyskali kopię głosu podobną w 85 % z zaledwie trzech sekund nagrania. Darmowe narzędzia są w sieci.", "real": 3, "todo": ["Powitanie poczty głosowej bez twojego głosu", "Zastanów się, zanim opublikujesz nagrania głosu", "Mów mało z nieznajomymi przez telefon"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
-   {"t": "Znajomy głos to nie dowód", "danger": "Niemiecka policja opisuje telefony, w których głos AI brzmiał jak córka ofiary i żądano 45 000 €.", "real": 3, "todo": ["Zawsze się rozłącz, gdy chodzi o pieniądze", "Oddzwoń sam na znany numer", "Zapytaj o hasło (rozdział Rodzina)"], "src": {"name": "TECHBOOK / policja, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
-  ], "story": {"text": "Klaus odbiera telefon. Mówi tylko „Halo, kto mówi?”. Cisza, potem ktoś się rozłącza.", "q": "Czy to może być groźne?", "opts": [{"a": "Nie, prawie nic nie powiedział", "ok": false, "fb": "Kilka sekund głosu może wystarczyć, by AI go skopiowała. Z nieznanymi numerami mów mało."}, {"a": "Tak, kilka sekund może wystarczyć", "ok": true, "fb": "Dokładnie! Kilka sekund może wystarczyć. Z nieznanymi numerami rozmawiaj krótko."}]}, "task": "Zmień powitanie poczty głosowej na standardowe"},
-  {"id": "family", "name": "Rodzina i hasło", "cards": [
-   {"t": "Szok + pieniądze = oszustwo", "danger": "Oszuści wywołują panikę: wypadek, areszt, kaucja. Dzięki AI rozmowa brzmi jak prawdziwy krewny.", "real": 3, "todo": ["Nagły wypadek + pieniądze = zawsze się rozłącz", "Nigdy nie dawaj pieniędzy kurierowi", "Policja nigdy nie żąda pieniędzy przez telefon"], "src": {"name": "Policja kantonu Bazylea-Miasto", "url": "https://www.bs.ch/en/node/38454"}},
-   {"t": "Rodzinne hasło", "danger": "Policja, organizacje konsumenckie i FBI zalecają tajne hasło. Sklonowany głos potrafi wiele, ale waszego hasła nie zna.", "real": 3, "todo": ["Wybierzcie słowo razem", "Przekazuj je tylko osobiście", "Czasem sprawdzajcie się dla zabawy"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
-  ], "story": {"text": "Dzwoni telefon. „Mamo, miałam wypadek! Potrzebuję natychmiast 5000 €, bo pójdę do więzienia!” Głos brzmi dokładnie jak córka.", "q": "Co robisz?", "opts": [{"a": "Idę do banku po pieniądze", "ok": false, "fb": "Właśnie na to liczą oszuści. Nagła sytuacja i prośba o pieniądze: rozłącz się i oddzwoń sam."}, {"a": "Rozłączam się i sam dzwonię do córki", "ok": true, "fb": "Świetnie! Zadzwoń na znany numer. Z hasłem pójdzie jeszcze szybciej."}]}, "task": "Ustal dziś z rodziną hasło"},
-  {"id": "photos", "name": "Zdjęcia i palce", "cards": [
-   {"t": "Znak pokoju", "danger": "Japońscy naukowcy odtworzyli odciski palców ze zdjęcia zrobionego z trzech metrów – ostrego i dobrze oświetlonego.", "real": 1, "todo": ["Nie pokazuj opuszków palców na wprost", "Nie publikuj zdjęć dłoni w wysokiej rozdzielczości", "Chroń ważne konta także PIN-em"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
-  ], "story": {"text": "Lena publikuje zdjęcie z wakacji, śmieje się i pokazuje znak pokoju. Zdjęcie jest bardzo ostre.", "q": "Czy ktoś może to wykorzystać?", "opts": [{"a": "Nie, to tylko zdjęcie", "ok": false, "fb": "Z takich zdjęć odtworzono już odciski palców. Rzadko, ale możliwe."}, {"a": "Tak, może odciski palców", "ok": true, "fb": "Dobrze! Bardzo ostre zdjęcia mogą zdradzić odciski. Rzadkie, ale łatwe do uniknięcia."}]}, "task": "Przejrzyj swoje publiczne zdjęcia: czy widać ostre opuszki palców?"},
-  {"id": "signature", "name": "Podpis", "cards": [
-   {"t": "Podpis na tablecie", "danger": "Na tablecie widzisz, gdzie się podpisujesz, ale nie co. Niemieckie organizacje konsumenckie zgłaszają podsuwanie umów w sklepach.", "real": 3, "todo": ["Poproś najpierw o cały tekst", "Weź kopię lub poproś o nią mailem", "Nigdy nie podpisuj pod presją"], "src": {"name": "Verbraucherzentrale Brandenburg (utopia.de)", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
-   {"t": "Twój podpis w sieci", "danger": "Zdjęcia podpisanych dokumentów można cyfrowo skopiować do innych dokumentów. Nie trzeba do tego nawet AI.", "real": 2, "todo": ["Nie publikuj zdjęć podpisanych dokumentów", "Skany wysyłaj tylko bezpiecznie", "Sprawdzaj wyciągi pod kątem nieznanych umów"], "src": {"name": "fynk – fałszowanie podpisu", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
-  ], "story": {"text": "W salonie telefonii Peter ma podpisać się na tablecie. Sprzedawca mówi: „To tylko potwierdzenie, szybko tutaj”.", "q": "Co powinien zrobić Peter?", "opts": [{"a": "Podpisać, sprzedawca wie", "ok": false, "fb": "Na tablecie nie widać, co się podpisuje. Tak czasem podsuwa się umowy."}, {"a": "Najpierw poprosić o cały tekst", "ok": true, "fb": "Dokładnie! Poproś o wszystko albo weź kopię do domu. Uczciwy sklep nie będzie miał nic przeciwko."}]}, "task": "Sprawdź wyciąg bankowy pod kątem nieznanych umów"}
+  {
+   "id": "typing",
+   "name": "PIN i klawiatura",
+   "cards": [
+    {
+     "t": "Zasłanianie PIN-u",
+     "danger": "Naukowcy wytrenowali AI na nagraniach zasłanianego wpisywania PIN-u. Odgadła 41 % czterocyfrowych PIN-ów w trzech próbach – tylko z ruchów dłoni.",
+     "real": 2,
+     "todo": [
+      "Zasłaniaj całą klawiaturę, nie tylko palce",
+      "Płać zbliżeniowo, gdy się da",
+      "Uważaj na dziwne elementy na bankomacie"
+     ],
+     "src": {
+      "name": "Uniwersytet w Padwie, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "Ciepło cię zdradza",
+     "danger": "Po pisaniu na klawiszach zostaje ciepło. AI Uniwersytetu w Glasgow odczytała 86 % haseł z obrazów termowizyjnych wykonanych w ciągu 20 sekund.",
+     "real": 1,
+     "todo": [
+      "Używaj długich haseł",
+      "Odcisk palca lub twarz zamiast kodu",
+      "Po wpisaniu połóż dłoń na klawiaturze"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "Mikrofon słucha",
+     "danger": "Brytyjscy naukowcy nauczyli AI rozpoznawać klawisze po dźwięku: 95 % trafień z telefonu obok, 93 % przez Zoom.",
+     "real": 1,
+     "todo": [
+      "Wycisz mikrofon, gdy wpisujesz hasło",
+      "Korzystaj z menedżera haseł",
+      "Włącz logowanie dwuetapowe"
+     ],
+     "src": {
+      "name": "Durham, Surrey i Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Erika wypłaca pieniądze z bankomatu. Wpisując PIN, trzyma lewą dłoń nad prawą.",
+    "q": "Czy jej PIN jest tak bezpieczny?",
+    "opts": [
+     {
+      "a": "Tak, dłoń wszystko zasłania",
+      "ok": false,
+      "fb": "Niezupełnie. AI potrafi odgadnąć wiele PIN-ów z samych ruchów dłoni. Lepiej zasłonić całą klawiaturę."
+     },
+     {
+      "a": "Nie do końca",
+      "ok": true,
+      "fb": "Dobrze! Ruch dłoni wiele zdradza. Zasłoń całą klawiaturę albo płać zbliżeniowo."
+     }
+    ]
+   },
+   "task": "Sprawdź, czy możesz płacić zbliżeniowo przy kasie"
+  },
+  {
+   "id": "voice",
+   "name": "Twój głos",
+   "cards": [
+    {
+     "t": "Trzy sekundy wystarczą",
+     "danger": "Badacze McAfee uzyskali kopię głosu podobną w 85 % z zaledwie trzech sekund nagrania. Darmowe narzędzia są w sieci.",
+     "real": 3,
+     "todo": [
+      "Powitanie poczty głosowej bez twojego głosu",
+      "Zastanów się, zanim opublikujesz nagrania głosu",
+      "Mów mało z nieznajomymi przez telefon"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "Znajomy głos to nie dowód",
+     "danger": "Niemiecka policja opisuje telefony, w których głos AI brzmiał jak córka ofiary i żądano 45 000 €.",
+     "real": 3,
+     "todo": [
+      "Zawsze się rozłącz, gdy chodzi o pieniądze",
+      "Oddzwoń sam na znany numer",
+      "Zapytaj o hasło (rozdział Rodzina)"
+     ],
+     "src": {
+      "name": "TECHBOOK / policja, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "Klaus odbiera telefon. Mówi tylko „Halo, kto mówi?”. Cisza, potem ktoś się rozłącza.",
+    "q": "Czy to może być groźne?",
+    "opts": [
+     {
+      "a": "Nie, prawie nic nie powiedział",
+      "ok": false,
+      "fb": "Kilka sekund głosu może wystarczyć, by AI go skopiowała. Z nieznanymi numerami mów mało."
+     },
+     {
+      "a": "Tak, kilka sekund może wystarczyć",
+      "ok": true,
+      "fb": "Dokładnie! Kilka sekund może wystarczyć. Z nieznanymi numerami rozmawiaj krótko."
+     }
+    ]
+   },
+   "task": "Zmień powitanie poczty głosowej na standardowe"
+  },
+  {
+   "id": "family",
+   "name": "Rodzina i hasło",
+   "cards": [
+    {
+     "t": "Szok + pieniądze = oszustwo",
+     "danger": "Oszuści wywołują panikę: wypadek, areszt, kaucja. Dzięki AI rozmowa brzmi jak prawdziwy krewny.",
+     "real": 3,
+     "todo": [
+      "Nagły wypadek + pieniądze = zawsze się rozłącz",
+      "Nigdy nie dawaj pieniędzy kurierowi",
+      "Policja nigdy nie żąda pieniędzy przez telefon"
+     ],
+     "src": {
+      "name": "Policja kantonu Bazylea-Miasto",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "Rodzinne hasło",
+     "danger": "Policja, organizacje konsumenckie i FBI zalecają tajne hasło. Sklonowany głos potrafi wiele, ale waszego hasła nie zna.",
+     "real": 3,
+     "todo": [
+      "Wybierzcie słowo razem",
+      "Przekazuj je tylko osobiście",
+      "Czasem sprawdzajcie się dla zabawy"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "Dzwoni telefon. „Mamo, miałam wypadek! Potrzebuję natychmiast 5000 €, bo pójdę do więzienia!” Głos brzmi dokładnie jak córka.",
+    "q": "Co robisz?",
+    "opts": [
+     {
+      "a": "Idę do banku po pieniądze",
+      "ok": false,
+      "fb": "Właśnie na to liczą oszuści. Nagła sytuacja i prośba o pieniądze: rozłącz się i oddzwoń sam."
+     },
+     {
+      "a": "Rozłączam się i sam dzwonię do córki",
+      "ok": true,
+      "fb": "Świetnie! Zadzwoń na znany numer. Z hasłem pójdzie jeszcze szybciej."
+     }
+    ]
+   },
+   "task": "Ustal dziś z rodziną hasło"
+  },
+  {
+   "id": "photos",
+   "name": "Zdjęcia i palce",
+   "cards": [
+    {
+     "t": "Znak pokoju",
+     "danger": "Japońscy naukowcy odtworzyli odciski palców ze zdjęcia zrobionego z trzech metrów – ostrego i dobrze oświetlonego.",
+     "real": 1,
+     "todo": [
+      "Nie pokazuj opuszków palców na wprost",
+      "Nie publikuj zdjęć dłoni w wysokiej rozdzielczości",
+      "Chroń ważne konta także PIN-em"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "Lena publikuje zdjęcie z wakacji, śmieje się i pokazuje znak pokoju. Zdjęcie jest bardzo ostre.",
+    "q": "Czy ktoś może to wykorzystać?",
+    "opts": [
+     {
+      "a": "Nie, to tylko zdjęcie",
+      "ok": false,
+      "fb": "Z takich zdjęć odtworzono już odciski palców. Rzadko, ale możliwe."
+     },
+     {
+      "a": "Tak, może odciski palców",
+      "ok": true,
+      "fb": "Dobrze! Bardzo ostre zdjęcia mogą zdradzić odciski. Rzadkie, ale łatwe do uniknięcia."
+     }
+    ]
+   },
+   "task": "Przejrzyj swoje publiczne zdjęcia: czy widać ostre opuszki palców?"
+  },
+  {
+   "id": "signature",
+   "name": "Podpis",
+   "cards": [
+    {
+     "t": "Podpis na tablecie",
+     "danger": "Na tablecie widzisz, gdzie się podpisujesz, ale nie co. Niemieckie organizacje konsumenckie zgłaszają podsuwanie umów w sklepach.",
+     "real": 3,
+     "todo": [
+      "Poproś najpierw o cały tekst",
+      "Weź kopię lub poproś o nią mailem",
+      "Nigdy nie podpisuj pod presją"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg (utopia.de)",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "Twój podpis w sieci",
+     "danger": "Zdjęcia podpisanych dokumentów można cyfrowo skopiować do innych dokumentów. Nie trzeba do tego nawet AI.",
+     "real": 2,
+     "todo": [
+      "Nie publikuj zdjęć podpisanych dokumentów",
+      "Skany wysyłaj tylko bezpiecznie",
+      "Sprawdzaj wyciągi pod kątem nieznanych umów"
+     ],
+     "src": {
+      "name": "fynk – fałszowanie podpisu",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "W salonie telefonii Peter ma podpisać się na tablecie. Sprzedawca mówi: „To tylko potwierdzenie, szybko tutaj”.",
+    "q": "Co powinien zrobić Peter?",
+    "opts": [
+     {
+      "a": "Podpisać, sprzedawca wie",
+      "ok": false,
+      "fb": "Na tablecie nie widać, co się podpisuje. Tak czasem podsuwa się umowy."
+     },
+     {
+      "a": "Najpierw poprosić o cały tekst",
+      "ok": true,
+      "fb": "Dokładnie! Poproś o wszystko albo weź kopię do domu. Uczciwy sklep nie będzie miał nic przeciwko."
+     }
+    ]
+   },
+   "task": "Sprawdź wyciąg bankowy pod kątem nieznanych umów"
+  }
  ],
  "whatWouldYouDo": "Co byś zrobił?",
  "doItNow": "Zrób to teraz",
@@ -80,10 +430,25 @@
  "bigText": "Duży tekst",
  "shield": "Twoja tarcza",
  "level": "Poziom",
- "levelNames": ["Nowicjusz", "Uważny", "Czujny", "Chroniony", "KImmun"],
+ "levelNames": [
+  "Nowicjusz",
+  "Uważny",
+  "Czujny",
+  "Chroniony",
+  "KImmun"
+ ],
  "qrTitle": "Przekaż aplikację",
  "qrText": "Niech druga osoba zeskanuje ten kod aparatem telefonu.",
  "qrButton": "Pokaż kod QR",
  "close": "Zamknij",
- "points": "pkt"
+ "points": "pkt",
+ "reviewTitle": "Twój wynik",
+ "reviewIntro": "Przejdźmy razem przez twoje odpowiedzi.",
+ "riskTitle": "Tu warto coś zmienić",
+ "whyBad": "Dlaczego to ryzykowne",
+ "doInstead": "Jak zrobić to lepiej",
+ "goodTitle": "Tu jesteś już chroniony",
+ "seeReview": "Zobacz wynik",
+ "toHome": "Wróć na start",
+ "yourAnswer": "Twoja odpowiedź"
 }

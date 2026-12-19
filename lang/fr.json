@@ -37,40 +37,390 @@
  "codeIdea": "Idée de mot",
  "codeNew": "Autre idée",
  "codeNote": "Rien n'est enregistré. Dis-le à ta famille en personne, jamais par message.",
- "codeWords": ["Phare", "Bottes de pluie", "Crêpe", "Gratte-ciel", "Fusée lunaire", "Soupe de potiron", "Hippocampe", "Sonnette de vélo", "Papillon", "Hérisson"],
+ "codeWords": [
+  "Phare",
+  "Bottes de pluie",
+  "Crêpe",
+  "Gratte-ciel",
+  "Fusée lunaire",
+  "Soupe de potiron",
+  "Hippocampe",
+  "Sonnette de vélo",
+  "Papillon",
+  "Hérisson"
+ ],
  "footer": "Gratuit · sans compte · aucune donnée ne quitte ton téléphone",
  "language": "Langue",
  "quiz": [
-  {"q": "Tapes-tu ton code au distributeur ou en caisse sans le cacher ?", "bad": "yes", "ch": "typing"},
-  {"q": "Ton répondeur a-t-il une annonce avec ta propre voix ?", "bad": "yes", "ch": "voice"},
-  {"q": "Y a-t-il des vidéos ou messages vocaux publics de toi en ligne ?", "bad": "yes", "ch": "voice"},
-  {"q": "Avez-vous un mot secret en famille pour les urgences ?", "bad": "no", "ch": "family"},
-  {"q": "Enverrais-tu de l'argent tout de suite si ton enfant t'appelait en pleurs ?", "bad": "yes", "ch": "family"},
-  {"q": "Publies-tu des photos où le bout de tes doigts est net (ex. signe de paix) ?", "bad": "yes", "ch": "photos"},
-  {"q": "Signes-tu sur la tablette du magasin sans lire le texte avant ?", "bad": "yes", "ch": "signature"},
-  {"q": "Tapes-tu des mots de passe micro allumé en visio ?", "bad": "yes", "ch": "typing"}
+  {
+   "q": "Tapes-tu ton code au distributeur ou en caisse sans le cacher ?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "L'IA peut deviner un code à partir des mouvements de la main filmés, et il y a des caméras presque partout.",
+   "fix": "Couvre tout le clavier ou paie sans contact."
+  },
+  {
+   "q": "Ton répondeur a-t-il une annonce avec ta propre voix ?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Ton annonce est un échantillon de voix tout prêt que n'importe qui peut enregistrer.",
+   "fix": "Mets une annonce standard sans ta voix."
+  },
+  {
+   "q": "Y a-t-il des vidéos ou messages vocaux publics de toi en ligne ?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Quelques secondes d'une vidéo suffisent pour copier ta voix avec l'IA.",
+   "fix": "Rends les vidéos avec ta voix visibles uniquement par tes amis."
+  },
+  {
+   "q": "Avez-vous un mot secret en famille pour les urgences ?",
+   "bad": "no",
+   "ch": "family",
+   "why": "Sans mot secret, tu ne peux pas vérifier au téléphone que c'est vraiment ton proche.",
+   "fix": "Choisissez un mot aujourd'hui et partagez-le seulement en personne."
+  },
+  {
+   "q": "Enverrais-tu de l'argent tout de suite si ton enfant t'appelait en pleurs ?",
+   "bad": "yes",
+   "ch": "family",
+   "why": "Les escrocs misent sur la panique. Avec l'IA, l'appel semble totalement réel.",
+   "fix": "Raccroche et rappelle toi-même au numéro que tu connais."
+  },
+  {
+   "q": "Publies-tu des photos où le bout de tes doigts est net (ex. signe de paix) ?",
+   "bad": "yes",
+   "ch": "photos",
+   "why": "On peut reconstituer des empreintes à partir de photos très nettes.",
+   "fix": "Ne montre pas le bout de tes doigts face à l'objectif."
+  },
+  {
+   "q": "Signes-tu sur la tablette du magasin sans lire le texte avant ?",
+   "bad": "yes",
+   "ch": "signature",
+   "why": "Sur la tablette, tu ne vois pas ce que tu signes : c'est ainsi que des contrats sont glissés.",
+   "fix": "Demande à voir tout le texte ou une copie."
+  },
+  {
+   "q": "Tapes-tu des mots de passe micro allumé en visio ?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "L'IA reconnaît les touches au son, même pendant une visio.",
+   "fix": "Coupe le micro ou utilise un gestionnaire de mots de passe."
+  },
+  {
+   "q": "Croirais-tu un appel vidéo juste parce que tu reconnais le visage ?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Visages et voix peuvent être falsifiés en direct. Une entreprise a perdu ainsi environ 25 millions de dollars en 2024.",
+   "fix": "S'il s'agit d'argent ou de secrets, raccroche et vérifie via un numéro connu."
+  },
+  {
+   "q": "Ferais-tu confiance à un placement recommandé par une célébrité en vidéo ?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Les fausses vidéos de célébrités font partie des arnaques à l'IA les plus courantes.",
+   "fix": "N'investis jamais via une publicité ; demande à ta banque ou à une association de consommateurs."
+  },
+  {
+   "q": "Cliques-tu sur des liens par SMS ou WhatsApp au sujet de colis, de la banque ou d'administrations ?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Avec l'IA, les messages frauduleux sont parfaits et personnalisés : difficile de les repérer.",
+   "fix": "Ne touche jamais le lien. Ouvre toi-même l'appli ou le site."
+  },
+  {
+   "q": "Ta date de naissance, le nom de ton animal ou ta ville sont-ils publics sur ton profil ?",
+   "bad": "yes",
+   "ch": "",
+   "why": "L'IA rassemble ces données en quelques secondes pour écrire des arnaques crédibles.",
+   "fix": "Passe ton profil en privé et supprime les infos personnelles."
+  },
+  {
+   "q": "Utilises-tu le même mot de passe pour plusieurs comptes ?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Si un service est piraté, des programmes essaient automatiquement ce mot de passe partout.",
+   "fix": "Utilise un gestionnaire de mots de passe : il retient tout pour toi."
+  },
+  {
+   "q": "La double authentification est-elle activée sur ta messagerie ?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "Avec ta messagerie, on peut réinitialiser presque tous tes autres mots de passe.",
+   "fix": "Active-la dans les paramètres."
+  },
+  {
+   "q": "Lirais-tu un code de confirmation si ta « banque » t'appelait pour le demander ?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Les vraies banques ne demandent jamais de code. Qui a le code a ton compte.",
+   "fix": "Raccroche et appelle toi-même ta banque au numéro connu."
+  },
+  {
+   "q": "Saisis-tu des mots de passe, coordonnées bancaires ou numéros de pièce d'identité dans des chats d'IA ?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Ce que tu tapes peut être enregistré, et de fausses applis d'IA collectent justement ces données.",
+   "fix": "Ne saisis jamais ce genre de données dans un chat."
+  }
  ],
  "chapterList": [
-  {"id": "typing", "name": "Code et clavier", "cards": [
-   {"t": "Cacher son code", "danger": "Des chercheurs ont entraîné une IA sur des vidéos de codes tapés main cachée. Elle a deviné 41 % des codes à 4 chiffres en trois essais, rien qu'avec les mouvements de la main.", "real": 2, "todo": ["Couvre tout le clavier, pas seulement les doigts", "Paie sans contact quand c'est possible", "Méfie-toi des éléments bizarres sur le distributeur"], "src": {"name": "Université de Padoue, 2021", "url": "https://www.unipd.it/node/83381"}},
-   {"t": "La chaleur te trahit", "danger": "Taper laisse de la chaleur sur les touches. Une IA de l'université de Glasgow a lu 86 % des mots de passe sur des images thermiques prises dans les 20 secondes.", "real": 1, "todo": ["Utilise des mots de passe longs", "Empreinte ou visage plutôt qu'un code", "Pose la main sur le clavier après avoir tapé"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
-   {"t": "Le micro écoute", "danger": "Des chercheurs britanniques ont appris à une IA à reconnaître les touches au son : 95 % de réussite avec un téléphone à côté, 93 % via Zoom.", "real": 1, "todo": ["Coupe le micro en visio quand tu tapes un mot de passe", "Utilise un gestionnaire de mots de passe", "Active la double authentification"], "src": {"name": "Durham, Surrey et Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
-  ], "story": {"text": "Erika retire de l'argent au distributeur. Elle tient la main gauche au-dessus de la droite en tapant son code.", "q": "Son code est-il en sécurité ?", "opts": [{"a": "Oui, la main cache tout", "ok": false, "fb": "Pas tout à fait. Une IA peut deviner beaucoup de codes rien qu'aux mouvements de la main. Mieux : couvrir tout le clavier."}, {"a": "Pas complètement", "ok": true, "fb": "Exact ! Le mouvement de la main en dit long. Couvre tout le clavier ou paie sans contact."}]}, "task": "Vérifie si tu peux payer sans contact en caisse"},
-  {"id": "voice", "name": "Ta voix", "cards": [
-   {"t": "Trois secondes suffisent", "danger": "Des chercheurs de McAfee ont obtenu une copie de voix ressemblante à 85 % avec trois secondes d'audio. Des outils gratuits existent en ligne.", "real": 3, "todo": ["Annonce de répondeur sans ta voix", "Réfléchis avant de publier des vidéos parlées", "Parle peu aux inconnus au téléphone"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
-   {"t": "Une voix familière n'est pas une preuve", "danger": "La police allemande signale des appels où une voix IA imitait la fille de la victime et réclamait 45 000 €.", "real": 3, "todo": ["Raccroche dès qu'on demande de l'argent", "Rappelle toi-même au numéro connu", "Demande le mot secret (chapitre Famille)"], "src": {"name": "TECHBOOK / police, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
-  ], "story": {"text": "Klaus reçoit un appel. Il dit juste « Allô, qui est-ce ? ». Silence, puis on raccroche.", "q": "Est-ce que ça peut être risqué ?", "opts": [{"a": "Non, il n'a presque rien dit", "ok": false, "fb": "Quelques secondes de voix peuvent suffire pour la copier avec l'IA. Avec un inconnu, parle peu."}, {"a": "Oui, quelques secondes peuvent suffire", "ok": true, "fb": "Exactement ! Quelques secondes suffisent parfois. Avec un numéro inconnu, reste bref."}]}, "task": "Remplace l'annonce de ton répondeur par une annonce standard"},
-  {"id": "family", "name": "Famille et mot secret", "cards": [
-   {"t": "Choc + argent = arnaque", "danger": "Les escrocs créent la panique : accident, arrestation, caution. Avec l'IA, l'appel ressemble à un vrai proche.", "real": 3, "todo": ["Urgence + argent = toujours raccrocher", "Ne jamais remettre d'argent à un coursier", "La police ne demande jamais d'argent au téléphone"], "src": {"name": "Police cantonale de Bâle-Ville", "url": "https://www.bs.ch/en/node/38454"}},
-   {"t": "Le mot secret familial", "danger": "La police, les associations de consommateurs et le FBI recommandent un mot secret. Une voix clonée peut beaucoup, mais ne connaît pas votre mot.", "real": 3, "todo": ["Choisissez un mot ensemble", "Partage-le uniquement en personne", "Testez-vous de temps en temps, en jouant"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
-  ], "story": {"text": "Le téléphone sonne. « Maman, j'ai eu un accident ! Il me faut 5 000 € tout de suite, sinon je vais en prison ! » C'est exactement la voix de sa fille.", "q": "Que fais-tu ?", "opts": [{"a": "Aller à la banque chercher l'argent", "ok": false, "fb": "C'est exactement ce que veulent les escrocs. Urgence et argent : raccroche et rappelle toi-même."}, {"a": "Raccrocher et appeler ma fille moi-même", "ok": true, "fb": "Parfait ! Appelle le numéro que tu connais. Avec un mot secret, c'est encore plus rapide."}]}, "task": "Choisis aujourd'hui un mot secret avec ta famille"},
-  {"id": "photos", "name": "Photos et doigts", "cards": [
-   {"t": "Le signe de paix", "danger": "Des chercheurs japonais ont reconstitué des empreintes à partir d'une photo prise à trois mètres, nette et bien éclairée.", "real": 1, "todo": ["Ne montre pas le bout des doigts de face", "Ne publie pas de photos de mains en haute résolution", "Protège aussi tes comptes importants par un code"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
-  ], "story": {"text": "Lena publie une photo de vacances en riant, avec le signe de paix. La photo est très nette.", "q": "Peut-on en faire un mauvais usage ?", "opts": [{"a": "Non, ce n'est qu'une photo", "ok": false, "fb": "Des chercheurs ont reconstitué des empreintes à partir de ce genre de photo. Rare, mais possible."}, {"a": "Oui, peut-être les empreintes", "ok": true, "fb": "Exact ! Les photos très nettes peuvent révéler des empreintes. Rare, mais facile à éviter."}]}, "task": "Regarde tes photos publiques : le bout de tes doigts est-il net ?"},
-  {"id": "signature", "name": "Signature", "cards": [
-   {"t": "Signer sur une tablette", "danger": "Sur la tablette, tu vois où tu signes, pas ce que tu signes. Des associations de consommateurs allemandes signalent des contrats glissés en magasin.", "real": 3, "todo": ["Demande à voir tout le texte avant", "Prends une copie ou demande-la par e-mail", "Ne signe jamais sous pression"], "src": {"name": "Verbraucherzentrale Brandenburg via utopia.de", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
-   {"t": "Ta signature en ligne", "danger": "Les photos de documents signés peuvent être copiées numériquement dans d'autres documents. Même pas besoin d'IA.", "real": 2, "todo": ["Ne publie pas de photos de documents signés", "Envoie les scans par un canal sûr", "Vérifie tes relevés pour des contrats inconnus"], "src": {"name": "fynk – falsification de signature", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
-  ], "story": {"text": "Dans la boutique de téléphonie, on demande à Peter de signer sur une tablette. Le vendeur dit : « C'est juste une confirmation, vite là. »", "q": "Que devrait faire Peter ?", "opts": [{"a": "Signer, le vendeur sait", "ok": false, "fb": "Sur la tablette, on ne voit pas ce qu'on signe. C'est ainsi que des contrats sont parfois glissés."}, {"a": "Demander à voir tout le texte avant", "ok": true, "fb": "Exactement ! Demande à tout voir ou prends une copie. Une boutique sérieuse n'y verra pas d'inconvénient."}]}, "task": "Vérifie ton relevé bancaire : y a-t-il des contrats inconnus ?"}
+  {
+   "id": "typing",
+   "name": "Code et clavier",
+   "cards": [
+    {
+     "t": "Cacher son code",
+     "danger": "Des chercheurs ont entraîné une IA sur des vidéos de codes tapés main cachée. Elle a deviné 41 % des codes à 4 chiffres en trois essais, rien qu'avec les mouvements de la main.",
+     "real": 2,
+     "todo": [
+      "Couvre tout le clavier, pas seulement les doigts",
+      "Paie sans contact quand c'est possible",
+      "Méfie-toi des éléments bizarres sur le distributeur"
+     ],
+     "src": {
+      "name": "Université de Padoue, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "La chaleur te trahit",
+     "danger": "Taper laisse de la chaleur sur les touches. Une IA de l'université de Glasgow a lu 86 % des mots de passe sur des images thermiques prises dans les 20 secondes.",
+     "real": 1,
+     "todo": [
+      "Utilise des mots de passe longs",
+      "Empreinte ou visage plutôt qu'un code",
+      "Pose la main sur le clavier après avoir tapé"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "Le micro écoute",
+     "danger": "Des chercheurs britanniques ont appris à une IA à reconnaître les touches au son : 95 % de réussite avec un téléphone à côté, 93 % via Zoom.",
+     "real": 1,
+     "todo": [
+      "Coupe le micro en visio quand tu tapes un mot de passe",
+      "Utilise un gestionnaire de mots de passe",
+      "Active la double authentification"
+     ],
+     "src": {
+      "name": "Durham, Surrey et Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Erika retire de l'argent au distributeur. Elle tient la main gauche au-dessus de la droite en tapant son code.",
+    "q": "Son code est-il en sécurité ?",
+    "opts": [
+     {
+      "a": "Oui, la main cache tout",
+      "ok": false,
+      "fb": "Pas tout à fait. Une IA peut deviner beaucoup de codes rien qu'aux mouvements de la main. Mieux : couvrir tout le clavier."
+     },
+     {
+      "a": "Pas complètement",
+      "ok": true,
+      "fb": "Exact ! Le mouvement de la main en dit long. Couvre tout le clavier ou paie sans contact."
+     }
+    ]
+   },
+   "task": "Vérifie si tu peux payer sans contact en caisse"
+  },
+  {
+   "id": "voice",
+   "name": "Ta voix",
+   "cards": [
+    {
+     "t": "Trois secondes suffisent",
+     "danger": "Des chercheurs de McAfee ont obtenu une copie de voix ressemblante à 85 % avec trois secondes d'audio. Des outils gratuits existent en ligne.",
+     "real": 3,
+     "todo": [
+      "Annonce de répondeur sans ta voix",
+      "Réfléchis avant de publier des vidéos parlées",
+      "Parle peu aux inconnus au téléphone"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "Une voix familière n'est pas une preuve",
+     "danger": "La police allemande signale des appels où une voix IA imitait la fille de la victime et réclamait 45 000 €.",
+     "real": 3,
+     "todo": [
+      "Raccroche dès qu'on demande de l'argent",
+      "Rappelle toi-même au numéro connu",
+      "Demande le mot secret (chapitre Famille)"
+     ],
+     "src": {
+      "name": "TECHBOOK / police, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "Klaus reçoit un appel. Il dit juste « Allô, qui est-ce ? ». Silence, puis on raccroche.",
+    "q": "Est-ce que ça peut être risqué ?",
+    "opts": [
+     {
+      "a": "Non, il n'a presque rien dit",
+      "ok": false,
+      "fb": "Quelques secondes de voix peuvent suffire pour la copier avec l'IA. Avec un inconnu, parle peu."
+     },
+     {
+      "a": "Oui, quelques secondes peuvent suffire",
+      "ok": true,
+      "fb": "Exactement ! Quelques secondes suffisent parfois. Avec un numéro inconnu, reste bref."
+     }
+    ]
+   },
+   "task": "Remplace l'annonce de ton répondeur par une annonce standard"
+  },
+  {
+   "id": "family",
+   "name": "Famille et mot secret",
+   "cards": [
+    {
+     "t": "Choc + argent = arnaque",
+     "danger": "Les escrocs créent la panique : accident, arrestation, caution. Avec l'IA, l'appel ressemble à un vrai proche.",
+     "real": 3,
+     "todo": [
+      "Urgence + argent = toujours raccrocher",
+      "Ne jamais remettre d'argent à un coursier",
+      "La police ne demande jamais d'argent au téléphone"
+     ],
+     "src": {
+      "name": "Police cantonale de Bâle-Ville",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "Le mot secret familial",
+     "danger": "La police, les associations de consommateurs et le FBI recommandent un mot secret. Une voix clonée peut beaucoup, mais ne connaît pas votre mot.",
+     "real": 3,
+     "todo": [
+      "Choisissez un mot ensemble",
+      "Partage-le uniquement en personne",
+      "Testez-vous de temps en temps, en jouant"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "Le téléphone sonne. « Maman, j'ai eu un accident ! Il me faut 5 000 € tout de suite, sinon je vais en prison ! » C'est exactement la voix de sa fille.",
+    "q": "Que fais-tu ?",
+    "opts": [
+     {
+      "a": "Aller à la banque chercher l'argent",
+      "ok": false,
+      "fb": "C'est exactement ce que veulent les escrocs. Urgence et argent : raccroche et rappelle toi-même."
+     },
+     {
+      "a": "Raccrocher et appeler ma fille moi-même",
+      "ok": true,
+      "fb": "Parfait ! Appelle le numéro que tu connais. Avec un mot secret, c'est encore plus rapide."
+     }
+    ]
+   },
+   "task": "Choisis aujourd'hui un mot secret avec ta famille"
+  },
+  {
+   "id": "photos",
+   "name": "Photos et doigts",
+   "cards": [
+    {
+     "t": "Le signe de paix",
+     "danger": "Des chercheurs japonais ont reconstitué des empreintes à partir d'une photo prise à trois mètres, nette et bien éclairée.",
+     "real": 1,
+     "todo": [
+      "Ne montre pas le bout des doigts de face",
+      "Ne publie pas de photos de mains en haute résolution",
+      "Protège aussi tes comptes importants par un code"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "Lena publie une photo de vacances en riant, avec le signe de paix. La photo est très nette.",
+    "q": "Peut-on en faire un mauvais usage ?",
+    "opts": [
+     {
+      "a": "Non, ce n'est qu'une photo",
+      "ok": false,
+      "fb": "Des chercheurs ont reconstitué des empreintes à partir de ce genre de photo. Rare, mais possible."
+     },
+     {
+      "a": "Oui, peut-être les empreintes",
+      "ok": true,
+      "fb": "Exact ! Les photos très nettes peuvent révéler des empreintes. Rare, mais facile à éviter."
+     }
+    ]
+   },
+   "task": "Regarde tes photos publiques : le bout de tes doigts est-il net ?"
+  },
+  {
+   "id": "signature",
+   "name": "Signature",
+   "cards": [
+    {
+     "t": "Signer sur une tablette",
+     "danger": "Sur la tablette, tu vois où tu signes, pas ce que tu signes. Des associations de consommateurs allemandes signalent des contrats glissés en magasin.",
+     "real": 3,
+     "todo": [
+      "Demande à voir tout le texte avant",
+      "Prends une copie ou demande-la par e-mail",
+      "Ne signe jamais sous pression"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg via utopia.de",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "Ta signature en ligne",
+     "danger": "Les photos de documents signés peuvent être copiées numériquement dans d'autres documents. Même pas besoin d'IA.",
+     "real": 2,
+     "todo": [
+      "Ne publie pas de photos de documents signés",
+      "Envoie les scans par un canal sûr",
+      "Vérifie tes relevés pour des contrats inconnus"
+     ],
+     "src": {
+      "name": "fynk – falsification de signature",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Dans la boutique de téléphonie, on demande à Peter de signer sur une tablette. Le vendeur dit : « C'est juste une confirmation, vite là. »",
+    "q": "Que devrait faire Peter ?",
+    "opts": [
+     {
+      "a": "Signer, le vendeur sait",
+      "ok": false,
+      "fb": "Sur la tablette, on ne voit pas ce qu'on signe. C'est ainsi que des contrats sont parfois glissés."
+     },
+     {
+      "a": "Demander à voir tout le texte avant",
+      "ok": true,
+      "fb": "Exactement ! Demande à tout voir ou prends une copie. Une boutique sérieuse n'y verra pas d'inconvénient."
+     }
+    ]
+   },
+   "task": "Vérifie ton relevé bancaire : y a-t-il des contrats inconnus ?"
+  }
  ],
  "whatWouldYouDo": "Que ferais-tu ?",
  "doItNow": "Fais-le maintenant",
@@ -80,10 +430,25 @@
  "bigText": "Grand texte",
  "shield": "Ton bouclier",
  "level": "Niveau",
- "levelNames": ["Débutant", "Attentif", "Vigilant", "Protégé", "KImmunisé"],
+ "levelNames": [
+  "Débutant",
+  "Attentif",
+  "Vigilant",
+  "Protégé",
+  "KImmunisé"
+ ],
  "qrTitle": "Transmettre l'app",
  "qrText": "Fais scanner ce code avec l'appareil photo du téléphone.",
  "qrButton": "Afficher le QR code",
  "close": "Fermer",
- "points": "points"
+ "points": "points",
+ "reviewTitle": "Ton résultat",
+ "reviewIntro": "Revoyons tes réponses ensemble.",
+ "riskTitle": "À changer",
+ "whyBad": "Pourquoi c'est risqué",
+ "doInstead": "Comment faire mieux",
+ "goodTitle": "Ici, tu es déjà protégé",
+ "seeReview": "Voir le résultat",
+ "toHome": "Retour à l'accueil",
+ "yourAnswer": "Ta réponse"
 }

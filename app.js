@@ -79,6 +79,7 @@ function home() {
     ${S.score == null ? '' : `<p>${T.scoreTitle}</p><p class="score">${S.score} %</p><p>${T.scoreSuffix}</p>`}
     <p>${scoreText}</p>
     <button class="btn primary" data-act="check">${S.score == null ? T.startCheck : T.redoCheck}</button>
+    ${S.lastAnswers && S.lastAnswers.length === T.quiz.length ? `<button class="btn" data-act="review">${T.seeReview}</button>` : ''}
   </section>
   <section class="card">
     <p class="label">🛡 ${T.shield}</p>
@@ -103,13 +104,43 @@ function home() {
   <p class="muted small" style="text-align:center">${T.footer}</p>`;
 }
 
+// Auswertung: jede riskante Antwort mit Begründung und besserem Weg
+function review() {
+  const ans = S.lastAnswers || [];
+  if (ans.length !== T.quiz.length) { view = { name: 'home' }; return home(); }
+  const items = T.quiz.map((q, i) => ({ q, bad: ans[i] }));
+  const risky = items.filter((x) => x.bad);
+  const good = items.filter((x) => !x.bad);
+  const riskCards = risky.map(({ q }, n) => {
+    const said = q.bad === 'yes' ? T.yes : T.no;
+    const chap = q.ch ? T.chapterList.find((c) => c.id === q.ch) : null;
+    return `<section class="card pop">
+      <p class="label">${n + 1} / ${risky.length}</p>
+      <p class="big-q">${esc(q.q)}</p>
+      <p class="muted small">${T.yourAnswer}: <b>${said}</b></p>
+      <div class="fb bad"><p class="label" style="color:var(--red)">${T.whyBad}</p><p>${esc(q.why)}</p></div>
+      <div class="fb ok"><p class="label" style="color:var(--green)">${T.doInstead}</p><p>${esc(q.fix)}</p></div>
+      ${readBtn(q.q + ' ' + T.whyBad + ': ' + q.why + ' ' + T.doInstead + ': ' + q.fix)}
+      ${chap ? `<button class="btn" data-chap="${chap.id}">${esc(chap.name)} <span class="arr">→</span></button>` : ''}
+    </section>`;
+  }).join('');
+  const goodList = good.map(({ q }) => `<li>${esc(q.q)}</li>`).join('');
+  return `<h2>${T.reviewTitle}</h2>
+  <section class="card accent"><p>${T.scoreTitle}</p><p class="score">${S.score} %</p><p>${T.scoreSuffix}</p><p>${T.reviewIntro}</p></section>
+  ${risky.length ? `<p class="label">${T.riskTitle} (${risky.length})</p>${riskCards}` : ''}
+  ${good.length ? `<section class="card"><p class="label">${T.goodTitle} (${good.length})</p><ul class="todo">${goodList}</ul></section>` : ''}
+  <button class="btn primary" data-act="share">${T.shareButton}</button>
+  <button class="btn" data-act="home"><span class="arr">←</span> ${T.toHome}</button>`;
+}
+
 function check() {
   const i = view.i;
   if (i >= T.quiz.length) {
     const bad = view.answers.filter(Boolean).length;
     S.score = Math.round(((T.quiz.length - bad) / T.quiz.length) * 100);
     if (!S.checked) { addPoints(20); S.checked = true; }
-    save(); view = { name: 'home' }; return home();
+    S.lastAnswers = view.answers;
+    save(); view = { name: 'review' }; return review();
   }
   const q = T.quiz[i];
   return `<p class="label">${T.question} ${i + 1} / ${T.quiz.length}</p>
@@ -161,7 +192,7 @@ function chapter() {
 function render() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   document.documentElement.classList.toggle('big', !!S.big);
-  app.innerHTML = view.name === 'check' ? check() : view.name === 'chapter' ? chapter() : home();
+  app.innerHTML = view.name === 'check' ? check() : view.name === 'chapter' ? chapter() : view.name === 'review' ? review() : home();
   window.scrollTo(0, 0);
 }
 
@@ -206,6 +237,7 @@ app.addEventListener('click', (e) => {
   switch (d.act) {
     case 'check': view = { name: 'check', i: 0, answers: [] }; return render();
     case 'home': view = { name: 'home' }; return render();
+    case 'review': view = { name: 'review' }; return render();
     case 'big': S.big = !S.big; save(); return render();
     case 'qr': return showQr();
     case 'share': return share();

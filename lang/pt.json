@@ -37,40 +37,390 @@
  "codeIdea": "Ideia de palavra",
  "codeNew": "Outra ideia",
  "codeNote": "Não fica guardada. Diz à família pessoalmente, nunca por chat.",
- "codeWords": ["Farol", "Galochas", "Panqueca", "Arranha-céus", "Foguetão", "Sopa de abóbora", "Cavalo-marinho", "Campainha", "Borboleta", "Ouriço"],
+ "codeWords": [
+  "Farol",
+  "Galochas",
+  "Panqueca",
+  "Arranha-céus",
+  "Foguetão",
+  "Sopa de abóbora",
+  "Cavalo-marinho",
+  "Campainha",
+  "Borboleta",
+  "Ouriço"
+ ],
  "footer": "Grátis · sem conta · nenhum dado sai do teu telemóvel",
  "language": "Idioma",
  "quiz": [
-  {"q": "Introduzes o PIN no multibanco ou na caixa sem o tapar?", "bad": "yes", "ch": "typing"},
-  {"q": "A tua caixa de correio de voz tem uma mensagem com a tua voz?", "bad": "yes", "ch": "voice"},
-  {"q": "Há vídeos ou mensagens de voz públicas tuas na internet?", "bad": "yes", "ch": "voice"},
-  {"q": "A tua família tem uma palavra-passe para emergências?", "bad": "no", "ch": "family"},
-  {"q": "Enviarias dinheiro logo se o teu filho te ligasse a chorar?", "bad": "yes", "ch": "family"},
-  {"q": "Publicas fotos em que as pontas dos dedos aparecem nítidas (ex. sinal de paz)?", "bad": "yes", "ch": "photos"},
-  {"q": "Assinas no ecrã da loja sem ler o texto antes?", "bad": "yes", "ch": "signature"},
-  {"q": "Escreves palavras-passe com o microfone ligado numa videochamada?", "bad": "yes", "ch": "typing"}
+  {
+   "q": "Introduzes o PIN no multibanco ou na caixa sem o tapar?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "A IA consegue adivinhar PIN pelos movimentos da mão em vídeo, e há câmaras em quase todo o lado.",
+   "fix": "Tapa o teclado todo ou paga sem contacto."
+  },
+  {
+   "q": "A tua caixa de correio de voz tem uma mensagem com a tua voz?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "A tua mensagem é uma amostra de voz pronta que qualquer pessoa pode gravar.",
+   "fix": "Usa uma mensagem padrão sem a tua voz."
+  },
+  {
+   "q": "Há vídeos ou mensagens de voz públicas tuas na internet?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Alguns segundos de um vídeo chegam para copiar a tua voz com IA.",
+   "fix": "Deixa os vídeos com a tua voz visíveis só para amigos."
+  },
+  {
+   "q": "A tua família tem uma palavra-passe para emergências?",
+   "bad": "no",
+   "ch": "family",
+   "why": "Sem palavra-passe não consegues confirmar ao telefone se é mesmo um familiar.",
+   "fix": "Combinem hoje uma palavra e partilhem-na só pessoalmente."
+  },
+  {
+   "q": "Enviarias dinheiro logo se o teu filho te ligasse a chorar?",
+   "bad": "yes",
+   "ch": "family",
+   "why": "Os burlões apostam no pânico. Com IA a chamada parece totalmente real.",
+   "fix": "Desliga e liga tu para o número que conheces."
+  },
+  {
+   "q": "Publicas fotos em que as pontas dos dedos aparecem nítidas (ex. sinal de paz)?",
+   "bad": "yes",
+   "ch": "photos",
+   "why": "A partir de fotos muito nítidas é possível reconstruir impressões digitais.",
+   "fix": "Não apontes as pontas dos dedos de frente para a câmara."
+  },
+  {
+   "q": "Assinas no ecrã da loja sem ler o texto antes?",
+   "bad": "yes",
+   "ch": "signature",
+   "why": "No ecrã não vês o que assinas: é assim que se impingem contratos.",
+   "fix": "Pede para ver o texto todo ou uma cópia."
+  },
+  {
+   "q": "Escreves palavras-passe com o microfone ligado numa videochamada?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "A IA reconhece as teclas pelo som, mesmo numa videochamada.",
+   "fix": "Desliga o microfone ou usa um gestor de palavras-passe."
+  },
+  {
+   "q": "Acreditarias numa videochamada só porque reconheces a cara?",
+   "bad": "yes",
+   "ch": "voice",
+   "why": "Hoje caras e vozes podem ser falsificadas em direto. Uma empresa perdeu assim cerca de 25 milhões de dólares em 2024.",
+   "fix": "Se houver dinheiro ou segredos, desliga e confirma por um número conhecido."
+  },
+  {
+   "q": "Confiarias num investimento recomendado por uma celebridade num vídeo?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Vídeos falsos de celebridades estão entre as burlas com IA mais comuns.",
+   "fix": "Nunca invistas através de anúncios; pergunta ao teu banco ou a uma associação de consumidores."
+  },
+  {
+   "q": "Carregas em links de SMS ou WhatsApp sobre encomendas, bancos ou serviços públicos?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Com IA, as mensagens de burla são perfeitas e pessoais: difíceis de reconhecer.",
+   "fix": "Nunca carregues no link. Abre tu a app ou o site."
+  },
+  {
+   "q": "O teu aniversário, o nome do teu animal ou a tua cidade estão públicos no perfil?",
+   "bad": "yes",
+   "ch": "",
+   "why": "A IA junta estes dados em segundos e cria com eles burlas credíveis.",
+   "fix": "Põe o perfil privado e apaga os dados pessoais."
+  },
+  {
+   "q": "Usas a mesma palavra-passe em várias contas?",
+   "bad": "yes",
+   "ch": "typing",
+   "why": "Se um serviço for pirateado, programas testam essa palavra-passe em todo o lado.",
+   "fix": "Usa um gestor de palavras-passe: ele lembra-se de tudo por ti."
+  },
+  {
+   "q": "A autenticação em dois passos está ativa no teu e-mail?",
+   "bad": "no",
+   "ch": "typing",
+   "why": "Com o teu e-mail é possível repor quase todas as outras palavras-passe.",
+   "fix": "Ativa-a nas definições."
+  },
+  {
+   "q": "Lerias um código de confirmação se o teu suposto banco ligasse a pedi-lo?",
+   "bad": "yes",
+   "ch": "",
+   "why": "Bancos verdadeiros nunca pedem códigos. Quem tem o código tem a tua conta.",
+   "fix": "Desliga e liga tu para o banco pelo número que conheces."
+  },
+  {
+   "q": "Escreves palavras-passe, dados bancários ou números de documentos em chats de IA?",
+   "bad": "yes",
+   "ch": "",
+   "why": "O que escreves pode ficar guardado, e apps de IA falsas recolhem exatamente estes dados.",
+   "fix": "Nunca escrevas dados destes num chat."
+  }
  ],
  "chapterList": [
-  {"id": "typing", "name": "PIN e teclado", "cards": [
-   {"t": "Tapar o PIN", "danger": "Investigadores treinaram uma IA com vídeos de PIN introduzidos com a mão tapada. Adivinhou 41 % dos PIN de 4 dígitos em três tentativas, só pelos movimentos da mão.", "real": 2, "todo": ["Tapa o teclado todo, não só os dedos", "Paga sem contacto quando possível", "Repara em peças estranhas no multibanco"], "src": {"name": "Universidade de Pádua, 2021", "url": "https://www.unipd.it/node/83381"}},
-   {"t": "O calor denuncia-te", "danger": "Ao escrever fica calor nas teclas. Uma IA da Universidade de Glasgow leu 86 % das palavras-passe em imagens térmicas tiradas em 20 segundos.", "real": 1, "todo": ["Usa palavras-passe longas", "Impressão digital ou rosto em vez de código", "Pousa a mão no teclado depois de escrever"], "src": {"name": "University of Glasgow, 2022", "url": "https://www.gla.ac.uk/news/headline_885914_en.html"}},
-   {"t": "O microfone ouve", "danger": "Investigadores britânicos ensinaram uma IA a reconhecer teclas pelo som: 95 % de acertos com um telemóvel ao lado, 93 % pelo Zoom.", "real": 1, "todo": ["Desliga o microfone ao escrever palavras-passe", "Usa um gestor de palavras-passe", "Ativa a autenticação em dois passos"], "src": {"name": "Durham, Surrey e Royal Holloway, 2023", "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"}}
-  ], "story": {"text": "A Erika levanta dinheiro no multibanco. Põe a mão esquerda por cima da direita enquanto marca o PIN.", "q": "O PIN dela está seguro assim?", "opts": [{"a": "Sim, a mão tapa tudo", "ok": false, "fb": "Nem por isso. Uma IA consegue adivinhar muitos PIN só pelos movimentos da mão. Melhor: tapar o teclado todo."}, {"a": "Não totalmente", "ok": true, "fb": "Certo! O movimento da mão revela muito. Tapa o teclado todo ou paga sem contacto."}]}, "task": "Verifica se podes pagar sem contacto na caixa"},
-  {"id": "voice", "name": "A tua voz", "cards": [
-   {"t": "Três segundos chegam", "danger": "Investigadores da McAfee obtiveram uma cópia de voz 85 % parecida com apenas três segundos de áudio. Há ferramentas grátis na internet.", "real": 3, "todo": ["Mensagem de voz sem a tua voz", "Pensa antes de publicar vídeos com a tua voz", "Fala pouco com desconhecidos ao telefone"], "src": {"name": "McAfee, 2023", "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"}},
-   {"t": "Uma voz conhecida não é prova", "danger": "A polícia alemã relata chamadas em que uma voz de IA soava como a filha da vítima e eram pedidos 45 000 €.", "real": 3, "todo": ["Desliga sempre que pedirem dinheiro", "Liga tu para o número que conheces", "Pergunta a palavra-passe (capítulo Família)"], "src": {"name": "TECHBOOK / polícia, 2025", "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"}}
-  ], "story": {"text": "O Klaus recebe uma chamada. Só diz «Estou, quem fala?». Silêncio, e desligam.", "q": "Isto pode ser perigoso?", "opts": [{"a": "Não, quase não disse nada", "ok": false, "fb": "Alguns segundos de voz podem chegar para a copiar com IA. Com números desconhecidos, fala pouco."}, {"a": "Sim, alguns segundos podem chegar", "ok": true, "fb": "Exatamente! Alguns segundos podem chegar. Com números desconhecidos, chamadas curtas."}]}, "task": "Muda a mensagem do correio de voz para uma padrão"},
-  {"id": "family", "name": "Família e palavra-passe", "cards": [
-   {"t": "Choque + dinheiro = burla", "danger": "Os burlões criam pânico: acidente, detenção, fiança. Com IA, a chamada parece mesmo de um familiar.", "real": 3, "todo": ["Emergência + dinheiro = desliga sempre", "Nunca entregues dinheiro a um estafeta", "A polícia nunca pede dinheiro por telefone"], "src": {"name": "Polícia cantonal de Basileia-Cidade", "url": "https://www.bs.ch/en/node/38454"}},
-   {"t": "A palavra-passe da família", "danger": "A polícia, associações de consumidores e o FBI recomendam uma palavra secreta. Uma voz clonada faz muito, mas não sabe a vossa palavra.", "real": 3, "todo": ["Escolham uma palavra juntos", "Partilha-a só pessoalmente", "Testem-se de vez em quando, a brincar"], "src": {"name": "FBI, 2024", "url": "https://www.ic3.gov/psa/2024/psa241203"}}
-  ], "story": {"text": "O telefone toca. «Mãe, tive um acidente! Preciso já de 5000 €, senão vou preso!» A voz é igualzinha à da filha.", "q": "O que fazes?", "opts": [{"a": "Vou ao banco buscar o dinheiro", "ok": false, "fb": "É exatamente isso que os burlões querem. Emergência mais pedido de dinheiro: desliga e liga tu."}, {"a": "Desligo e ligo eu à minha filha", "ok": true, "fb": "Perfeito! Liga para o número que conheces. Com uma palavra-passe é ainda mais rápido."}]}, "task": "Combina hoje uma palavra-passe com a tua família"},
-  {"id": "photos", "name": "Fotos e dedos", "cards": [
-   {"t": "O sinal de paz", "danger": "Investigadores japoneses reconstruíram impressões digitais a partir de uma foto tirada a três metros, nítida e bem iluminada.", "real": 1, "todo": ["Não mostres as pontas dos dedos de frente", "Não publiques fotos de mãos em alta resolução", "Protege contas importantes também com PIN"], "src": {"name": "National Institute of Informatics, 2017", "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"}}
-  ], "story": {"text": "A Lena publica uma foto de férias a rir e a fazer o sinal de paz. A foto está muito nítida.", "q": "Alguém pode usá-la mal?", "opts": [{"a": "Não, é só uma foto", "ok": false, "fb": "Já se reconstruíram impressões digitais a partir de fotos assim. Raro, mas possível."}, {"a": "Sim, talvez as impressões digitais", "ok": true, "fb": "Certo! Fotos muito nítidas podem revelar impressões digitais. Raro, mas fácil de evitar."}]}, "task": "Revê as tuas fotos públicas: veem-se as pontas dos dedos nítidas?"},
-  {"id": "signature", "name": "Assinatura", "cards": [
-   {"t": "Assinar num ecrã", "danger": "No ecrã vês onde assinas, mas não o quê. Associações de consumidores alemãs relatam contratos impingidos em lojas.", "real": 3, "todo": ["Pede para ver o texto todo antes", "Leva uma cópia ou pede-a por e-mail", "Nunca assines sob pressão"], "src": {"name": "Verbraucherzentrale Brandenburg (utopia.de)", "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"}},
-   {"t": "A tua assinatura online", "danger": "Fotos de documentos assinados podem ser copiadas digitalmente para outros documentos. Nem é preciso IA.", "real": 2, "todo": ["Não publiques fotos de documentos assinados", "Envia digitalizações só por canais seguros", "Verifica extratos por contratos desconhecidos"], "src": {"name": "fynk – falsificação de assinatura", "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"}}
-  ], "story": {"text": "Na loja de telemóveis pedem ao Peter que assine num ecrã. O vendedor diz: «É só uma confirmação, aqui, rápido».", "q": "O que deve o Peter fazer?", "opts": [{"a": "Assinar, o vendedor sabe", "ok": false, "fb": "No ecrã não vês o que assinas. É assim que às vezes se impingem contratos."}, {"a": "Pedir para ver o texto todo antes", "ok": true, "fb": "Exatamente! Pede para ver tudo ou leva uma cópia para casa. Uma loja séria não se importa."}]}, "task": "Verifica o extrato bancário por contratos que não conheces"}
+  {
+   "id": "typing",
+   "name": "PIN e teclado",
+   "cards": [
+    {
+     "t": "Tapar o PIN",
+     "danger": "Investigadores treinaram uma IA com vídeos de PIN introduzidos com a mão tapada. Adivinhou 41 % dos PIN de 4 dígitos em três tentativas, só pelos movimentos da mão.",
+     "real": 2,
+     "todo": [
+      "Tapa o teclado todo, não só os dedos",
+      "Paga sem contacto quando possível",
+      "Repara em peças estranhas no multibanco"
+     ],
+     "src": {
+      "name": "Universidade de Pádua, 2021",
+      "url": "https://www.unipd.it/node/83381"
+     }
+    },
+    {
+     "t": "O calor denuncia-te",
+     "danger": "Ao escrever fica calor nas teclas. Uma IA da Universidade de Glasgow leu 86 % das palavras-passe em imagens térmicas tiradas em 20 segundos.",
+     "real": 1,
+     "todo": [
+      "Usa palavras-passe longas",
+      "Impressão digital ou rosto em vez de código",
+      "Pousa a mão no teclado depois de escrever"
+     ],
+     "src": {
+      "name": "University of Glasgow, 2022",
+      "url": "https://www.gla.ac.uk/news/headline_885914_en.html"
+     }
+    },
+    {
+     "t": "O microfone ouve",
+     "danger": "Investigadores britânicos ensinaram uma IA a reconhecer teclas pelo som: 95 % de acertos com um telemóvel ao lado, 93 % pelo Zoom.",
+     "real": 1,
+     "todo": [
+      "Desliga o microfone ao escrever palavras-passe",
+      "Usa um gestor de palavras-passe",
+      "Ativa a autenticação em dois passos"
+     ],
+     "src": {
+      "name": "Durham, Surrey e Royal Holloway, 2023",
+      "url": "https://www.bleepingcomputer.com/news/security/new-acoustic-attack-steals-data-from-keystrokes-with-95-percent-accuracy/"
+     }
+    }
+   ],
+   "story": {
+    "text": "A Erika levanta dinheiro no multibanco. Põe a mão esquerda por cima da direita enquanto marca o PIN.",
+    "q": "O PIN dela está seguro assim?",
+    "opts": [
+     {
+      "a": "Sim, a mão tapa tudo",
+      "ok": false,
+      "fb": "Nem por isso. Uma IA consegue adivinhar muitos PIN só pelos movimentos da mão. Melhor: tapar o teclado todo."
+     },
+     {
+      "a": "Não totalmente",
+      "ok": true,
+      "fb": "Certo! O movimento da mão revela muito. Tapa o teclado todo ou paga sem contacto."
+     }
+    ]
+   },
+   "task": "Verifica se podes pagar sem contacto na caixa"
+  },
+  {
+   "id": "voice",
+   "name": "A tua voz",
+   "cards": [
+    {
+     "t": "Três segundos chegam",
+     "danger": "Investigadores da McAfee obtiveram uma cópia de voz 85 % parecida com apenas três segundos de áudio. Há ferramentas grátis na internet.",
+     "real": 3,
+     "todo": [
+      "Mensagem de voz sem a tua voz",
+      "Pensa antes de publicar vídeos com a tua voz",
+      "Fala pouco com desconhecidos ao telefone"
+     ],
+     "src": {
+      "name": "McAfee, 2023",
+      "url": "https://www.mcafee.com/en-us/ai/news/ai-voice-scam.html"
+     }
+    },
+    {
+     "t": "Uma voz conhecida não é prova",
+     "danger": "A polícia alemã relata chamadas em que uma voz de IA soava como a filha da vítima e eram pedidos 45 000 €.",
+     "real": 3,
+     "todo": [
+      "Desliga sempre que pedirem dinheiro",
+      "Liga tu para o número que conheces",
+      "Pergunta a palavra-passe (capítulo Família)"
+     ],
+     "src": {
+      "name": "TECHBOOK / polícia, 2025",
+      "url": "https://www.techbook.de/mobile-lifestyle/telefon-betrugsmasche-ki-generierte-stimmen"
+     }
+    }
+   ],
+   "story": {
+    "text": "O Klaus recebe uma chamada. Só diz «Estou, quem fala?». Silêncio, e desligam.",
+    "q": "Isto pode ser perigoso?",
+    "opts": [
+     {
+      "a": "Não, quase não disse nada",
+      "ok": false,
+      "fb": "Alguns segundos de voz podem chegar para a copiar com IA. Com números desconhecidos, fala pouco."
+     },
+     {
+      "a": "Sim, alguns segundos podem chegar",
+      "ok": true,
+      "fb": "Exatamente! Alguns segundos podem chegar. Com números desconhecidos, chamadas curtas."
+     }
+    ]
+   },
+   "task": "Muda a mensagem do correio de voz para uma padrão"
+  },
+  {
+   "id": "family",
+   "name": "Família e palavra-passe",
+   "cards": [
+    {
+     "t": "Choque + dinheiro = burla",
+     "danger": "Os burlões criam pânico: acidente, detenção, fiança. Com IA, a chamada parece mesmo de um familiar.",
+     "real": 3,
+     "todo": [
+      "Emergência + dinheiro = desliga sempre",
+      "Nunca entregues dinheiro a um estafeta",
+      "A polícia nunca pede dinheiro por telefone"
+     ],
+     "src": {
+      "name": "Polícia cantonal de Basileia-Cidade",
+      "url": "https://www.bs.ch/en/node/38454"
+     }
+    },
+    {
+     "t": "A palavra-passe da família",
+     "danger": "A polícia, associações de consumidores e o FBI recomendam uma palavra secreta. Uma voz clonada faz muito, mas não sabe a vossa palavra.",
+     "real": 3,
+     "todo": [
+      "Escolham uma palavra juntos",
+      "Partilha-a só pessoalmente",
+      "Testem-se de vez em quando, a brincar"
+     ],
+     "src": {
+      "name": "FBI, 2024",
+      "url": "https://www.ic3.gov/psa/2024/psa241203"
+     }
+    }
+   ],
+   "story": {
+    "text": "O telefone toca. «Mãe, tive um acidente! Preciso já de 5000 €, senão vou preso!» A voz é igualzinha à da filha.",
+    "q": "O que fazes?",
+    "opts": [
+     {
+      "a": "Vou ao banco buscar o dinheiro",
+      "ok": false,
+      "fb": "É exatamente isso que os burlões querem. Emergência mais pedido de dinheiro: desliga e liga tu."
+     },
+     {
+      "a": "Desligo e ligo eu à minha filha",
+      "ok": true,
+      "fb": "Perfeito! Liga para o número que conheces. Com uma palavra-passe é ainda mais rápido."
+     }
+    ]
+   },
+   "task": "Combina hoje uma palavra-passe com a tua família"
+  },
+  {
+   "id": "photos",
+   "name": "Fotos e dedos",
+   "cards": [
+    {
+     "t": "O sinal de paz",
+     "danger": "Investigadores japoneses reconstruíram impressões digitais a partir de uma foto tirada a três metros, nítida e bem iluminada.",
+     "real": 1,
+     "todo": [
+      "Não mostres as pontas dos dedos de frente",
+      "Não publiques fotos de mãos em alta resolução",
+      "Protege contas importantes também com PIN"
+     ],
+     "src": {
+      "name": "National Institute of Informatics, 2017",
+      "url": "https://www.engadget.com/2017-01-13-peace-sign-pics-fingerprints.html"
+     }
+    }
+   ],
+   "story": {
+    "text": "A Lena publica uma foto de férias a rir e a fazer o sinal de paz. A foto está muito nítida.",
+    "q": "Alguém pode usá-la mal?",
+    "opts": [
+     {
+      "a": "Não, é só uma foto",
+      "ok": false,
+      "fb": "Já se reconstruíram impressões digitais a partir de fotos assim. Raro, mas possível."
+     },
+     {
+      "a": "Sim, talvez as impressões digitais",
+      "ok": true,
+      "fb": "Certo! Fotos muito nítidas podem revelar impressões digitais. Raro, mas fácil de evitar."
+     }
+    ]
+   },
+   "task": "Revê as tuas fotos públicas: veem-se as pontas dos dedos nítidas?"
+  },
+  {
+   "id": "signature",
+   "name": "Assinatura",
+   "cards": [
+    {
+     "t": "Assinar num ecrã",
+     "danger": "No ecrã vês onde assinas, mas não o quê. Associações de consumidores alemãs relatam contratos impingidos em lojas.",
+     "real": 3,
+     "todo": [
+      "Pede para ver o texto todo antes",
+      "Leva uma cópia ou pede-a por e-mail",
+      "Nunca assines sob pressão"
+     ],
+     "src": {
+      "name": "Verbraucherzentrale Brandenburg (utopia.de)",
+      "url": "https://utopia.de/ratgeber/expertinnen-warnen-elektronisch-unterschreiben-hat-einen-nachteil_725191/"
+     }
+    },
+    {
+     "t": "A tua assinatura online",
+     "danger": "Fotos de documentos assinados podem ser copiadas digitalmente para outros documentos. Nem é preciso IA.",
+     "real": 2,
+     "todo": [
+      "Não publiques fotos de documentos assinados",
+      "Envia digitalizações só por canais seguros",
+      "Verifica extratos por contratos desconhecidos"
+     ],
+     "src": {
+      "name": "fynk – falsificação de assinatura",
+      "url": "https://fynk.com/de/blog/unterschriftsfaelschung/"
+     }
+    }
+   ],
+   "story": {
+    "text": "Na loja de telemóveis pedem ao Peter que assine num ecrã. O vendedor diz: «É só uma confirmação, aqui, rápido».",
+    "q": "O que deve o Peter fazer?",
+    "opts": [
+     {
+      "a": "Assinar, o vendedor sabe",
+      "ok": false,
+      "fb": "No ecrã não vês o que assinas. É assim que às vezes se impingem contratos."
+     },
+     {
+      "a": "Pedir para ver o texto todo antes",
+      "ok": true,
+      "fb": "Exatamente! Pede para ver tudo ou leva uma cópia para casa. Uma loja séria não se importa."
+     }
+    ]
+   },
+   "task": "Verifica o extrato bancário por contratos que não conheces"
+  }
  ],
  "whatWouldYouDo": "O que farias?",
  "doItNow": "Faz agora",
@@ -80,10 +430,25 @@
  "bigText": "Letra grande",
  "shield": "O teu escudo",
  "level": "Nível",
- "levelNames": ["Novato", "Atento", "Alerta", "Protegido", "KImune"],
+ "levelNames": [
+  "Novato",
+  "Atento",
+  "Alerta",
+  "Protegido",
+  "KImune"
+ ],
  "qrTitle": "Passar a app",
  "qrText": "Pede à outra pessoa para ler este código com a câmara do telemóvel.",
  "qrButton": "Mostrar código QR",
  "close": "Fechar",
- "points": "pontos"
+ "points": "pontos",
+ "reviewTitle": "O teu resultado",
+ "reviewIntro": "Vamos rever juntos as tuas respostas.",
+ "riskTitle": "Aqui deves mudar algo",
+ "whyBad": "Porque é arriscado",
+ "doInstead": "Como fazer melhor",
+ "goodTitle": "Aqui já estás protegido",
+ "seeReview": "Ver resultado",
+ "toHome": "Voltar ao início",
+ "yourAnswer": "A tua resposta"
 }
